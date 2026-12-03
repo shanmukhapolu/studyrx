@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "question": "Which professional is primarily responsible for analyzing patient specimens and interpreting laboratory results as part of the diagnostic team?",
+    "options": [
+      "Medical laboratory scientist",
+      "Unit secretary",
+      "Radiologic technologist",
+      "Respiratory therapist"
+    ],
+    "correctAnswer": "Medical laboratory scientist",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Easy",
+    "explanation": "Medical laboratory scientists perform and evaluate laboratory testing on patient specimens and communicate results that support diagnosis, treatment, and monitoring.",
+    "tag": "Clinical Lab Professions"
+  },
+  {
+    "id": 2,
+    "question": "Which document provides standardized information about a chemical's hazards, handling, and emergency measures?",
+    "options": [
+      "Patient intake form",
+      "Safety data sheet",
+      "Quality control chart",
+      "Specimen requisition"
+    ],
+    "correctAnswer": "Safety data sheet",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Easy",
+    "explanation": "A safety data sheet (SDS) communicates chemical hazards, protective measures, storage information, and emergency procedures. Laboratories use SDSs as part of chemical safety programs.",
+    "tag": "Biological Safety"
+  },
+  {
+    "id": 3,
+    "question": "A laboratory records 18 positive results among 120 specimens tested. What percentage of specimens were positive?",
+    "options": [
+      "12%",
+      "15%",
+      "18%",
+      "20%"
+    ],
+    "correctAnswer": "15%",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Easy",
+    "explanation": "The percentage is (18 ÷ 120) × 100 = 15%. The denominator is the total number of specimens tested.",
+    "tag": "Laboratory Math"
+  },
+  {
+    "id": 4,
+    "question": "Which formed element is primarily responsible for transporting oxygen from the lungs to body tissues?",
+    "options": [
+      "Platelet",
+      "Neutrophil",
+      "Erythrocyte",
+      "Lymphocyte"
+    ],
+    "correctAnswer": "Erythrocyte",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Easy",
+    "explanation": "Erythrocytes contain hemoglobin, which binds oxygen in the lungs and releases it to tissues. Platelets support hemostasis, while leukocytes participate in immune defense.",
+    "tag": "Hematology & Hemostasis"
+  },
+  {
+    "id": 5,
+    "question": "Which immunoglobulin class is typically the first antibody produced during a primary immune response?",
+    "options": [
+      "IgA",
+      "IgE",
+      "IgG",
+      "IgM"
+    ],
+    "correctAnswer": "IgM",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Medium",
+    "explanation": "IgM is generally the first immunoglobulin class produced during a primary immune response. Class switching can later produce other antibody classes, including IgG.",
+    "tag": "Immunology"
+  },
+  {
+    "id": 6,
+    "question": "A urine specimen has a high specific gravity. Which interpretation is most directly supported by this finding?",
+    "options": [
+      "The urine is relatively concentrated",
+      "The urine contains no dissolved solutes",
+      "The specimen is necessarily infected",
+      "The kidneys have stopped filtering"
+    ],
+    "correctAnswer": "The urine is relatively concentrated",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Medium",
+    "explanation": "Specific gravity compares urine density with the density of water and reflects the concentration of dissolved substances. It must be interpreted alongside other findings and clinical context.",
+    "tag": "Urinalysis"
+  },
+  {
+    "id": 7,
+    "question": "Which analyte is commonly used to assess average blood glucose over approximately the previous two to three months?",
+    "options": [
+      "Serum sodium",
+      "Hemoglobin A1c",
+      "Total bilirubin",
+      "Serum albumin"
+    ],
+    "correctAnswer": "Hemoglobin A1c",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Easy",
+    "explanation": "Hemoglobin A1c reflects the proportion of hemoglobin with glucose attached and provides an estimate of average glycemia over the lifespan of circulating erythrocytes.",
+    "tag": "Clinical Chemistry"
+  },
+  {
+    "id": 8,
+    "question": "A Gram stain shows purple cocci arranged in clusters. Which bacterial group is most consistent with this appearance?",
+    "options": [
+      "Gram-negative bacilli",
+      "Gram-positive cocci",
+      "Acid-fast rods",
+      "Spirochetes"
+    ],
+    "correctAnswer": "Gram-positive cocci",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Medium",
+    "explanation": "Gram-positive organisms retain the crystal violet-iodine complex and appear purple. Cocci are spherical bacteria; clusters are a common arrangement among staphylococci.",
+    "tag": "Clinical Microbiology"
+  },
+  {
+    "id": 9,
+    "question": "Which parasite group includes organisms such as tapeworms and roundworms?",
+    "options": [
+      "Helminths",
+      "Protozoa",
+      "Fungi",
+      "Arthropods"
+    ],
+    "correctAnswer": "Helminths",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Easy",
+    "explanation": "Helminths are parasitic worms, including cestodes (tapeworms) and nematodes (roundworms). Protozoa are single-celled eukaryotic organisms.",
+    "tag": "Parasitology"
+  },
+  {
+    "id": 10,
+    "question": "A laboratory control result falls outside its established acceptable range. What is the most appropriate general quality practice?",
+    "options": [
+      "Release patient results immediately",
+      "Ignore the control if patient values look typical",
+      "Investigate the problem before reporting affected results",
+      "Change the reference interval to include the control"
+    ],
+    "correctAnswer": "Investigate the problem before reporting affected results",
+    "category": "Clinical Laboratory Science",
+    "difficulty": "Hard",
+    "explanation": "Out-of-range quality control may indicate an analytical problem. The laboratory should investigate, document corrective action, and follow its validated quality procedures before releasing potentially affected patient results.",
+    "tag": "Biological Safety"
+  }
+]
