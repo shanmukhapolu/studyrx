@@ -3,8 +3,8 @@
     "id": 1,
     "question": "Which brain structure is most closely associated with forming new explicit memories?",
     "options": [
-      "Hippocampus",
       "Medulla",
+      "Hippocampus",
       "Cerebellar vermis",
       "Occipital cortex"
     ],
@@ -18,10 +18,10 @@
     "id": 2,
     "question": "A person can detect a sound but has difficulty identifying its source or meaning. Which psychological process is most directly involved in interpreting sensory information?",
     "options": [
-      "Perception",
       "Reflex",
       "Habituation",
-      "Motor planning"
+      "Motor planning",
+      "Perception"
     ],
     "correctAnswer": "Perception",
     "category": "Behavioral Health",
@@ -33,12 +33,12 @@
     "id": 3,
     "question": "Which condition is characterized by persistent patterns of inattention and/or hyperactivity-impulsivity that interfere with functioning across settings?",
     "options": [
+      "ADHD",
       "Autism spectrum disorder",
-      "Attention-deficit/hyperactivity disorder",
       "Specific phobia",
       "Obsessive-compulsive disorder"
     ],
-    "correctAnswer": "Attention-deficit/hyperactivity disorder",
+    "correctAnswer": "ADHD",
     "category": "Behavioral Health",
     "difficulty": "Easy",
     "explanation": "ADHD involves developmentally inappropriate levels of inattention and/or hyperactivity-impulsivity that cause impairment. Evaluation considers symptoms, onset, and functioning in more than one setting.",
@@ -48,10 +48,10 @@
     "id": 4,
     "question": "Which therapeutic approach emphasizes identifying and changing unhelpful thought patterns and behaviors?",
     "options": [
+      "Traditional psychoanalytic therapy",
+      "Electroconvulsive treatment",
       "Cognitive behavioral therapy",
-      "Psychoanalysis only",
-      "Electroconvulsive therapy",
-      "Light therapy"
+      "Bright-light treatment"
     ],
     "correctAnswer": "Cognitive behavioral therapy",
     "category": "Behavioral Health",
@@ -63,10 +63,10 @@
     "id": 5,
     "question": "Which term describes the process of recognizing a developing substance-use problem and connecting a person with appropriate support?",
     "options": [
+      "Punitive isolation of the person",
       "Screening and referral",
-      "Punitive isolation",
-      "Diagnostic imaging",
-      "Behavioral extinction"
+      "Diagnostic imaging of symptoms",
+      "Behavioral extinction procedures"
     ],
     "correctAnswer": "Screening and referral",
     "category": "Behavioral Health",
@@ -78,10 +78,10 @@
     "id": 6,
     "question": "Which factor is an example of a protective factor that can support resilience during periods of stress?",
     "options": [
-      "Reliable social support",
       "Persistent social isolation",
       "Chronic sleep disruption",
-      "Unmanaged financial strain"
+      "Unmanaged financial strain",
+      "Reliable social support"
     ],
     "correctAnswer": "Reliable social support",
     "category": "Behavioral Health",
@@ -108,10 +108,10 @@
     "id": 8,
     "question": "Which historical development most directly helped establish psychology as an experimental scientific discipline?",
     "options": [
+      "The publication of James's psychology textbook",
+      "The establishment of Freud's psychoanalytic clinic",
       "The opening of Wundt's laboratory in Leipzig",
-      "The discovery of penicillin",
-      "The first use of X-ray imaging",
-      "The development of the germ theory"
+      "The first standardized intelligence test"
     ],
     "correctAnswer": "The opening of Wundt's laboratory in Leipzig",
     "category": "Behavioral Health",
@@ -123,10 +123,10 @@
     "id": 9,
     "question": "Which sleep stage is most strongly associated with vivid dreaming and rapid eye movements?",
     "options": [
-      "N1 sleep",
-      "N2 sleep",
-      "N3 sleep",
-      "REM sleep"
+      "Stage-one non-REM sleep",
+      "REM sleep",
+      "Stage-two non-REM sleep",
+      "Stage-three non-REM sleep"
     ],
     "correctAnswer": "REM sleep",
     "category": "Behavioral Health",
@@ -138,10 +138,10 @@
     "id": 10,
     "question": "Which public-health approach aims to reduce risk before a behavioral health condition develops?",
     "options": [
-      "Primary prevention",
       "Tertiary rehabilitation",
       "Post-acute treatment",
-      "Relapse monitoring"
+      "Relapse monitoring",
+      "Primary prevention"
     ],
     "correctAnswer": "Primary prevention",
     "category": "Behavioral Health",
