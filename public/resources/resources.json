@@ -18,7 +18,7 @@
     "eventId": "anatomy-and-physiology",
     "title": "HOSA ATC Event Guidelines",
     "description": "Official HOSA Guidelines for ATC Events",
-    "link": "https://hosa.org/wp-content/uploads/2026/03/25-26-ATC-Cengage-FINAL-March5-1.pdf"
+    "link": "https://hosa.org/wp-content/uploads/2026/11/ATC-NGL-Cengage-Tests-FINAL-11.5.pdf"
   },
   {
     "id": "med-spelling-official-guidelines",
@@ -27,7 +27,7 @@
     "description": "Official HOSA Guidelines for Medical Spelling",
     "link": "https://hosa.org/wp-content/uploads/2025/08/25-26-MS-Aug30.pdf"
   },
-   {
+  {
     "id": "health-info-official-guidelines",
     "eventId": "health-informatics",
     "title": "HOSA Health Informatics Guidelines",
@@ -40,5 +40,54 @@
     "title": "AARC Student Resources Page",
     "description": "AARC website with videos for Round 2 Skills preparation.",
     "link": "https://www.aarc.org/events-and-programs/aarc-hosa-you-connecting-our-future/hosa-student-resources/"
+  },
+  {
+    "id": "pathophysiology-2026-27-guidelines",
+    "eventId": "pathophysiology",
+    "title": "HOSA Pathophysiology Guidelines (2026–2027)",
+    "description": "Official event guidelines and written test plan.",
+    "link": "https://hosa.org/wp-content/uploads/2026/08/Patho-26-27-FINAL-1.pdf"
+  },
+  {
+    "id": "dental-science-2026-27-guidelines",
+    "eventId": "dental-science",
+    "title": "HOSA Dental Science Guidelines (2026–2027)",
+    "description": "Official event guidelines, written test plan, and skills information.",
+    "link": "https://hosa.org/wp-content/uploads/2026/10/DS-26-27-Update.pdf"
+  },
+  {
+    "id": "clinical-laboratory-science-2026-27-guidelines",
+    "eventId": "clinical-laboratory-science",
+    "title": "HOSA Clinical Laboratory Science Guidelines (2026–2027)",
+    "description": "Official event guidelines and written test plan.",
+    "link": "https://hosa.org/wp-content/uploads/2026/08/CLS_MLS-26-27-FINAL-2-1.pdf"
+  },
+  {
+    "id": "behavioral-health-2026-27-guidelines",
+    "eventId": "behavioral-health",
+    "title": "HOSA Behavioral Health Guidelines (2026–2027)",
+    "description": "Official event guidelines and written test plan.",
+    "link": "https://hosa.org/wp-content/uploads/2026/08/BH-26-27.pdf"
+  },
+  {
+    "id": "human-growth-development-2026-27-guidelines",
+    "eventId": "human-growth-and-development",
+    "title": "HOSA Human Growth & Development Guidelines (2026–2027)",
+    "description": "Official event guidelines and written test plan.",
+    "link": "https://hosa.org/wp-content/uploads/2026/08/HGD-26-27.pdf"
+  },
+  {
+    "id": "forensic-science-2026-27-guidelines",
+    "eventId": "forensic-science",
+    "title": "HOSA Forensic Science Guidelines (2026–2027)",
+    "description": "Official event guidelines and written test plan.",
+    "link": "https://hosa.org/wp-content/uploads/2026/08/Forensic-Science-26-27.pdf"
+  },
+  {
+    "id": "math-for-health-professionals-2026-27-guidelines",
+    "eventId": "math-for-health-professionals",
+    "title": "HOSA NGL/Cengage ATC Guidelines (2026–2027)",
+    "description": "Official test plan, including Math for Health Professionals.",
+    "link": "https://hosa.org/wp-content/uploads/2026/11/ATC-NGL-Cengage-Tests-FINAL-11.5.pdf"
   }
 ]
