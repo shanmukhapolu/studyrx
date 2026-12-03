@@ -4,8 +4,8 @@
     "question": "Which dental professional is specifically trained to diagnose and surgically treat diseases of the supporting structures of the teeth?",
     "options": [
       "Endodontist",
-      "Orthodontist",
       "Periodontist",
+      "Orthodontist",
       "Prosthodontist"
     ],
     "correctAnswer": "Periodontist",
@@ -19,9 +19,9 @@
     "question": "Which structure forms the primary hard outer covering of the anatomical crown of a tooth?",
     "options": [
       "Cementum",
-      "Enamel",
       "Dentin",
-      "Pulp"
+      "Pulp",
+      "Enamel"
     ],
     "correctAnswer": "Enamel",
     "category": "Dental Science",
@@ -33,12 +33,12 @@
     "id": 3,
     "question": "A patient has a localized area of demineralization in enamel without cavitation. Which process is most directly responsible for the mineral loss?",
     "options": [
-      "Acid production by plaque bacteria",
-      "Excessive salivary buffering",
+      "Biofilm acid production",
+      "Excess salivary buffering",
       "Increased enamel maturation",
-      "Deposition of secondary dentin"
+      "Secondary dentin deposition"
     ],
-    "correctAnswer": "Acid production by plaque bacteria",
+    "correctAnswer": "Biofilm acid production",
     "category": "Dental Science",
     "difficulty": "Medium",
     "explanation": "Bacteria in dental biofilm metabolize fermentable carbohydrates and produce acids. Repeated low-pH episodes can dissolve minerals from enamel, initiating caries.",
@@ -50,8 +50,8 @@
     "options": [
       "Mandibular central incisor",
       "Maxillary canine",
-      "Mandibular first premolar",
-      "Maxillary first molar"
+      "Maxillary first molar",
+      "Mandibular first premolar"
     ],
     "correctAnswer": "Maxillary first molar",
     "category": "Dental Science",
@@ -64,8 +64,8 @@
     "question": "Which term describes the process that destroys all forms of microbial life, including bacterial spores?",
     "options": [
       "Disinfection",
-      "Antisepsis",
       "Sterilization",
+      "Antisepsis",
       "Sanitation"
     ],
     "correctAnswer": "Sterilization",
@@ -78,10 +78,10 @@
     "id": 6,
     "question": "Which instrument is designed to detect irregularities on tooth surfaces, including calculus deposits and carious lesions?",
     "options": [
-      "Explorer",
       "Amalgam carrier",
       "Burnisher",
-      "Matrix retainer"
+      "Matrix retainer",
+      "Explorer"
     ],
     "correctAnswer": "Explorer",
     "category": "Dental Science",
@@ -93,9 +93,9 @@
     "id": 7,
     "question": "On a dental radiograph, which structure normally appears more radiopaque than the surrounding soft tissues?",
     "options": [
+      "Enamel",
       "Pulp chamber",
       "Periodontal ligament space",
-      "Enamel",
       "Air space"
     ],
     "correctAnswer": "Enamel",
@@ -108,9 +108,9 @@
     "id": 8,
     "question": "A patient becomes pale and briefly loses consciousness during a dental appointment. Which event is most consistent with a transient reduction in cerebral perfusion triggered by stress?",
     "options": [
-      "Syncope",
       "Anaphylaxis",
       "Hyperglycemia",
+      "Syncope",
       "Asthma exacerbation"
     ],
     "correctAnswer": "Syncope",
@@ -153,12 +153,12 @@
     "id": 11,
     "question": "Why are protective barriers and appropriate personal protective equipment used during dental procedures?",
     "options": [
-      "To reduce exposure to potentially infectious material",
-      "To eliminate the need for hand hygiene",
-      "To make instruments sterile after use",
-      "To replace environmental cleaning"
+      "Reduce infection exposure",
+      "Replace routine hand hygiene",
+      "Sterilize instruments after use",
+      "Eliminate environmental cleaning"
     ],
-    "correctAnswer": "To reduce exposure to potentially infectious material",
+    "correctAnswer": "Reduce infection exposure",
     "category": "Dental Science",
     "difficulty": "Medium",
     "explanation": "PPE and barriers reduce occupational exposure to blood, saliva, and other potentially infectious materials. They complement, rather than replace, hand hygiene, instrument processing, and environmental cleaning.",
@@ -168,12 +168,12 @@
     "id": 12,
     "question": "A restoration is being placed in a prepared cavity. Which material is commonly used as a temporary restorative material because it can be placed and removed relatively easily?",
     "options": [
-      "Zinc oxide-eugenol cement",
-      "Dental porcelain",
-      "Cast gold alloy",
-      "Cobalt-chromium framework"
+      "Feldspathic dental porcelain",
+      "High-noble cast gold",
+      "Zinc oxide-eugenol",
+      "Cobalt-chromium alloy"
     ],
-    "correctAnswer": "Zinc oxide-eugenol cement",
+    "correctAnswer": "Zinc oxide-eugenol",
     "category": "Dental Science",
     "difficulty": "Hard",
     "explanation": "Zinc oxide-eugenol materials have historically been used in temporary restorations and provisional applications. Definitive material selection depends on the clinical indication and current product guidance.",
