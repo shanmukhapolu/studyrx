@@ -18,10 +18,10 @@
     "id": 2,
     "question": "A coronary artery becomes occluded, reducing oxygen delivery to a region of the myocardium. The resulting inadequate blood supply is called:",
     "options": [
-      "Ischemia",
       "Edema",
       "Fibrosis",
-      "Embolism"
+      "Embolism",
+      "Ischemia"
     ],
     "correctAnswer": "Ischemia",
     "category": "Pathophysiology",
@@ -33,9 +33,9 @@
     "id": 3,
     "question": "A patient with long-standing hypertension develops thickening of the left ventricular wall. Which cellular adaptation most directly accounts for this change?",
     "options": [
+      "Hypertrophy",
       "Hyperplasia",
       "Metaplasia",
-      "Hypertrophy",
       "Dysplasia"
     ],
     "correctAnswer": "Hypertrophy",
@@ -49,8 +49,8 @@
     "question": "A patient with chronic gastroesophageal reflux develops replacement of the normal distal esophageal squamous epithelium with intestinal-type columnar epithelium. This adaptation is:",
     "options": [
       "Necrosis",
-      "Metaplasia",
       "Apoptosis",
+      "Metaplasia",
       "Anaplasia"
     ],
     "correctAnswer": "Metaplasia",
@@ -63,8 +63,8 @@
     "id": 5,
     "question": "A patient with emphysema has destruction of alveolar walls and reduced elastic recoil. Which functional consequence is most directly expected?",
     "options": [
-      "Reduced expiratory airflow",
       "Increased diffusion surface",
+      "Reduced expiratory airflow",
       "Increased lung compliance only",
       "Reduced residual lung volume"
     ],
@@ -80,8 +80,8 @@
     "options": [
       "Glucagon",
       "Cortisol",
-      "Insulin",
-      "Aldosterone"
+      "Aldosterone",
+      "Insulin"
     ],
     "correctAnswer": "Insulin",
     "category": "Pathophysiology",
@@ -109,8 +109,8 @@
     "question": "A patient has progressive loss of dopamine-producing neurons in the substantia nigra. Which condition is most closely associated with this pathologic change?",
     "options": [
       "Multiple sclerosis",
-      "Parkinson disease",
       "Myasthenia gravis",
+      "Parkinson disease",
       "Huntington disease"
     ],
     "correctAnswer": "Parkinson disease",
@@ -124,8 +124,8 @@
     "question": "A patient has recurrent urinary tract obstruction that causes dilation of the renal pelvis and calyces. This finding is called:",
     "options": [
       "Glomerulonephritis",
-      "Nephrotic syndrome",
       "Hydronephrosis",
+      "Nephrotic syndrome",
       "Cystitis"
     ],
     "correctAnswer": "Hydronephrosis",
@@ -169,8 +169,8 @@
     "question": "A skin biopsy shows a localized area of tissue death caused by prolonged loss of blood supply. Which term describes this process?",
     "options": [
       "Edema",
-      "Necrosis",
       "Fibrosis",
+      "Necrosis",
       "Hyperplasia"
     ],
     "correctAnswer": "Necrosis",
