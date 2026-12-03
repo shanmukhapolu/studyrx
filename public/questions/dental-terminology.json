@@ -1,0 +1,1702 @@
+[
+  {
+    "id": 1,
+    "question": "A patient needs evaluation of oral health, routine preventive services, and coordination of referrals to specialists. Which dental professional most commonly provides this broad scope of care?",
+    "options": [
+      "General dentist",
+      "Oral pathologist",
+      "Dental laboratory technician",
+      "Oral radiologist"
+    ],
+    "correctAnswer": "General dentist",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "General dentists provide comprehensive oral health assessment and a wide range of preventive, diagnostic, and restorative services, coordinating specialist referrals when needed.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Education Association — Dental Career FAQs",
+    "sourceUrl": "https://www.adea.org/godental/future-dentists/faq"
+  },
+  {
+    "id": 2,
+    "question": "Which specialist focuses on diseases of the dental pulp and tissues surrounding the tooth root?",
+    "options": [
+      "Periodontist",
+      "Endodontist",
+      "Orthodontist",
+      "Prosthodontist"
+    ],
+    "correctAnswer": "Endodontist",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Endodontists specialize in the diagnosis and treatment of diseases and injuries affecting the dental pulp and periradicular tissues.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Education Association — Dental Career FAQs",
+    "sourceUrl": "https://www.adea.org/godental/future-dentists/faq"
+  },
+  {
+    "id": 3,
+    "question": "Which specialty is primarily concerned with correcting malocclusion and abnormal alignment of teeth and jaws?",
+    "options": [
+      "Periodontics",
+      "Prosthodontics",
+      "Orthodontics",
+      "Endodontics"
+    ],
+    "correctAnswer": "Orthodontics",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Orthodontics and dentofacial orthopedics addresses malocclusion and the alignment and relationships of teeth and facial structures.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Education Association — Dental Career FAQs",
+    "sourceUrl": "https://www.adea.org/godental/future-dentists/faq"
+  },
+  {
+    "id": 4,
+    "question": "A patient has progressive loss of periodontal attachment and supporting alveolar bone. Which specialist focuses on these supporting tissues?",
+    "options": [
+      "Endodontist",
+      "Oral radiologist",
+      "Prosthodontist",
+      "Periodontist"
+    ],
+    "correctAnswer": "Periodontist",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Periodontists specialize in the prevention, diagnosis, and treatment of diseases affecting the gingiva, periodontal ligament, cementum, and alveolar supporting bone.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "National Institute of Dental and Craniofacial Research — Periodontal (Gum) Disease",
+    "sourceUrl": "https://www.nidcr.nih.gov/health-info/gum-disease"
+  },
+  {
+    "id": 5,
+    "question": "Which dental specialty focuses on replacing missing teeth and restoring oral function with prostheses?",
+    "options": [
+      "Prosthodontics",
+      "Endodontics",
+      "Oral pathology",
+      "Orthodontics"
+    ],
+    "correctAnswer": "Prosthodontics",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Prosthodontics focuses on the restoration and replacement of missing or damaged teeth and related oral structures.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Education Association — Dental Career FAQs",
+    "sourceUrl": "https://www.adea.org/godental/future-dentists/faq"
+  },
+  {
+    "id": 6,
+    "question": "A patient requires evaluation and surgical treatment of a complex condition involving the jaws and facial skeleton. Which specialist is most directly trained for this scope?",
+    "options": [
+      "Pediatric dentist",
+      "Oral and maxillofacial surgeon",
+      "Periodontist",
+      "Dental hygienist"
+    ],
+    "correctAnswer": "Oral and maxillofacial surgeon",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Oral and maxillofacial surgeons diagnose and surgically manage diseases, injuries, deformities, and defects of the oral and maxillofacial region.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 7,
+    "question": "Which specialist's practice is focused on the oral health of infants, children, and adolescents, including patients with special health care needs?",
+    "options": [
+      "Endodontist",
+      "Prosthodontist",
+      "Pediatric dentist",
+      "Oral radiologist"
+    ],
+    "correctAnswer": "Pediatric dentist",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Pediatric dentists provide age-specific oral health care for children and adolescents and are trained to address their developmental and behavioral needs.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Education Association — Dental Career FAQs",
+    "sourceUrl": "https://www.adea.org/godental/future-dentists/faq"
+  },
+  {
+    "id": 8,
+    "question": "A tooth-colored shell is bonded to the facial surface of an anterior tooth primarily to alter its appearance. Which restorative option is described?",
+    "options": [
+      "Full denture",
+      "Implant fixture",
+      "Periodontal splint",
+      "Veneer"
+    ],
+    "correctAnswer": "Veneer",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A veneer is a thin restoration that covers the facial surface of a tooth and is commonly used for esthetic changes in shape, color, or surface appearance.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 9,
+    "question": "Which term describes the artificial tooth that occupies the space between retainers in a fixed dental bridge?",
+    "options": [
+      "Pontic",
+      "Abutment",
+      "Implant fixture",
+      "Coping"
+    ],
+    "correctAnswer": "Pontic",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A pontic is the artificial tooth component of a fixed partial denture that replaces a missing natural tooth.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 10,
+    "question": "In a fixed partial denture, what is the role of an abutment tooth?",
+    "options": [
+      "It replaces the missing tooth in the gap",
+      "It provides support or retention for the prosthesis",
+      "It forms the gingival margin",
+      "It records the opposing arch"
+    ],
+    "correctAnswer": "It provides support or retention for the prosthesis",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An abutment is a tooth or implant that supports or retains a prosthesis. The pontic replaces the missing tooth in a fixed bridge.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 11,
+    "question": "Which implant design is placed within the alveolar or basal jawbone?",
+    "options": [
+      "Eposteal",
+      "Transosteal",
+      "Endosteal",
+      "Submucosal"
+    ],
+    "correctAnswer": "Endosteal",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An endosteal implant is placed into the alveolar or basal bone of the maxilla or mandible.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 12,
+    "question": "A removable prosthesis replaces all teeth in one edentulous arch. Which term is most accurate?",
+    "options": [
+      "Fixed partial denture",
+      "Overdenture",
+      "Removable partial denture",
+      "Complete denture"
+    ],
+    "correctAnswer": "Complete denture",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "A complete denture replaces the full dentition in an edentulous maxillary or mandibular arch.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 13,
+    "question": "A patient has an unerupted third molar positioned against adjacent bone and unlikely to erupt normally. Which descriptor applies?",
+    "options": [
+      "Impacted tooth",
+      "Supernumerary tooth",
+      "Avulsed tooth",
+      "Ankylosed tooth"
+    ],
+    "correctAnswer": "Impacted tooth",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An impacted tooth is unerupted or partially erupted and positioned so that complete eruption is unlikely because of obstruction by another tooth, bone, or soft tissue.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 14,
+    "question": "A dental office laboratory fabricates a crown outside the patient's mouth from a digital scan. How is this procedure classified?",
+    "options": [
+      "Direct",
+      "Indirect",
+      "Prophylactic",
+      "Palliative"
+    ],
+    "correctAnswer": "Indirect",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An indirect procedure involves laboratory activity away from the patient's oral cavity. Many crowns and other prostheses are fabricated indirectly.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 15,
+    "question": "Which specialty studies and manages diseases affecting the oral cavity, jaws, and adjacent structures using clinical and microscopic assessment?",
+    "options": [
+      "Orthodontics",
+      "Prosthodontics",
+      "Oral and maxillofacial pathology",
+      "Pediatric dentistry"
+    ],
+    "correctAnswer": "Oral and maxillofacial pathology",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Oral and maxillofacial pathology concerns the nature, identification, diagnosis, and management of diseases of the oral and maxillofacial region.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 16,
+    "question": "A tooth's supporting tissues include gingiva, periodontal ligament, cementum, and alveolar bone. What collective term describes these structures?",
+    "options": [
+      "Pulp complex",
+      "Dentinal tubules",
+      "Oral mucosa",
+      "Periodontium"
+    ],
+    "correctAnswer": "Periodontium",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "The periodontium comprises the tissues that invest and support the teeth, including gingiva, periodontal ligament, cementum, and alveolar supporting bone.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "National Institute of Dental and Craniofacial Research — Periodontal (Gum) Disease",
+    "sourceUrl": "https://www.nidcr.nih.gov/health-info/gum-disease"
+  },
+  {
+    "id": 17,
+    "question": "A patient has a persistent inflammatory lesion at the apex of a tooth associated with pulpal disease. Which specialty most directly evaluates the pulpal and periapical diagnosis?",
+    "options": [
+      "Endodontics",
+      "Orthodontics",
+      "Prosthodontics",
+      "Dental public health"
+    ],
+    "correctAnswer": "Endodontics",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Endodontics focuses on pulpal and periapical disease. The American Association of Endodontists maintains consensus terminology for these diagnostic categories.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Association of Endodontists — Glossary of Endodontic Terms",
+    "sourceUrl": "https://www.aae.org/specialty/clinical-resources/glossary-endodontic-terms/"
+  },
+  {
+    "id": 18,
+    "question": "Which term refers to a space between adjacent teeth in the same dental arch?",
+    "options": [
+      "Furcation",
+      "Diastema",
+      "Cingulum",
+      "Tuberosity"
+    ],
+    "correctAnswer": "Diastema",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A diastema is a space or gap between adjacent teeth in the same arch.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 19,
+    "question": "The visible portion of a tooth above the surrounding gingiva is called the:",
+    "options": [
+      "Anatomical root",
+      "Pulp chamber",
+      "Clinical crown",
+      "Apical foramen"
+    ],
+    "correctAnswer": "Clinical crown",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "The clinical crown is the portion of a tooth not covered by surrounding tissues. It may differ from the anatomical crown, which is defined by enamel coverage.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 20,
+    "question": "Which structure connects the tooth root to the surrounding alveolar bone and helps absorb functional forces?",
+    "options": [
+      "Enamel",
+      "Pulp",
+      "Cementum",
+      "Periodontal ligament"
+    ],
+    "correctAnswer": "Periodontal ligament",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "The periodontal ligament is a specialized connective tissue between root cementum and alveolar bone; it provides attachment and sensory feedback and helps distribute forces.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 21,
+    "question": "A dental professional uses a small mirror to view posterior surfaces and retract soft tissue during an examination. Which instrument is being used?",
+    "options": [
+      "Mouth mirror",
+      "Periodontal curette",
+      "Spoon excavator",
+      "Matrix retainer"
+    ],
+    "correctAnswer": "Mouth mirror",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "A mouth mirror provides indirect vision, reflection of light, and gentle retraction of soft tissues during an oral examination.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 22,
+    "question": "Which instrument is designed with a fine working end to detect surface irregularities and evaluate tooth surfaces during an examination?",
+    "options": [
+      "Burnisher",
+      "Explorer",
+      "Amalgam carrier",
+      "Impression tray"
+    ],
+    "correctAnswer": "Explorer",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An explorer is a diagnostic instrument used to evaluate tooth surfaces and detect irregularities; it is distinct from a periodontal probe, which measures sulcus or pocket depth.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 23,
+    "question": "A marked, slender instrument is used to assess the depth of the gingival sulcus or periodontal pocket. Which instrument is it?",
+    "options": [
+      "Excavator",
+      "Condenser",
+      "Periodontal probe",
+      "Burnisher"
+    ],
+    "correctAnswer": "Periodontal probe",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A periodontal probe has measurement markings and is used to assess sulcus or periodontal pocket depth and related periodontal findings.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "National Institute of Dental and Craniofacial Research — Periodontal (Gum) Disease",
+    "sourceUrl": "https://www.nidcr.nih.gov/health-info/gum-disease"
+  },
+  {
+    "id": 24,
+    "question": "Which instrument has a broad, flat working end commonly used to smooth or adapt restorative material?",
+    "options": [
+      "Explorer",
+      "Scaler",
+      "Surgical elevator",
+      "Burnisher"
+    ],
+    "correctAnswer": "Burnisher",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A burnisher has a smooth working end used to contour or smooth restorative material surfaces.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 25,
+    "question": "A clinician removes soft carious dentin from a prepared cavity using a spoon-shaped hand instrument. Which instrument is most likely?",
+    "options": [
+      "Spoon excavator",
+      "Mouth mirror",
+      "Periodontal probe",
+      "Articulator"
+    ],
+    "correctAnswer": "Spoon excavator",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A spoon excavator is a hand instrument with a spoon-shaped working end used to remove soft material from a cavity preparation.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 26,
+    "question": "Which instrument is specifically designed to remove mineralized deposits from tooth surfaces?",
+    "options": [
+      "Impression spatula",
+      "Scaler",
+      "Amalgam well",
+      "Crown remover"
+    ],
+    "correctAnswer": "Scaler",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Scalers are designed for removal of plaque and calculus deposits from tooth surfaces; different designs are used for different surfaces and locations.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "National Institute of Dental and Craniofacial Research — Periodontal (Gum) Disease",
+    "sourceUrl": "https://www.nidcr.nih.gov/health-info/gum-disease"
+  },
+  {
+    "id": 27,
+    "question": "A small device holds a matrix band in position around a tooth during a restorative procedure. Which component performs this function?",
+    "options": [
+      "Articulator",
+      "Cotton pliers",
+      "Matrix retainer",
+      "Facebow"
+    ],
+    "correctAnswer": "Matrix retainer",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "A matrix retainer secures a matrix band around a tooth, helping form a temporary wall for a restoration.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 28,
+    "question": "Which instrument is used to carry and place a restorative material into a prepared cavity?",
+    "options": [
+      "Periodontal probe",
+      "Mouth mirror",
+      "Explorer",
+      "Amalgam carrier"
+    ],
+    "correctAnswer": "Amalgam carrier",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An amalgam carrier is designed to transfer amalgam to a prepared cavity. The term describes the instrument's function, not a recommendation about restorative-material selection.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 29,
+    "question": "Which device is used to hold and orient maxillary and mandibular casts to reproduce their relationship?",
+    "options": [
+      "Articulator",
+      "Evacuator tip",
+      "Scaler",
+      "Excavator"
+    ],
+    "correctAnswer": "Articulator",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An articulator is a mechanical device that represents the temporomandibular joints and jaws and to which casts may be attached to simulate mandibular movement.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 30,
+    "question": "An instrument with opposing beaks is designed to grasp and remove a tooth. Which broad instrument type is described?",
+    "options": [
+      "Condenser",
+      "Extraction forceps",
+      "Burnisher",
+      "Periodontal probe"
+    ],
+    "correctAnswer": "Extraction forceps",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Extraction forceps are designed to grasp a tooth during extraction. Different patterns correspond to tooth and arch anatomy.",
+    "tag": "Dental Instruments",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 31,
+    "question": "Which term means relief from pain without necessarily producing loss of sensation in all modalities?",
+    "options": [
+      "Anesthesia",
+      "Analgesia",
+      "Paresthesia",
+      "Dysesthesia"
+    ],
+    "correctAnswer": "Analgesia",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Analgesia refers to the absence or reduction of pain perception. It does not necessarily mean all sensation is absent.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 32,
+    "question": "Which term refers to loss of sensation, including the ability to perceive pain, in a defined region or more broadly?",
+    "options": [
+      "Analgesia",
+      "Hyperalgesia",
+      "Anesthesia",
+      "Allodynia"
+    ],
+    "correctAnswer": "Anesthesia",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Anesthesia means loss of sensation. The term may describe a localized sensory block or a broader state, depending on context.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 33,
+    "question": "A patient reports pain from a normally nonpainful light touch. Which sensory term describes this phenomenon?",
+    "options": [
+      "Hyperesthesia",
+      "Paresthesia",
+      "Hypoalgesia",
+      "Allodynia"
+    ],
+    "correctAnswer": "Allodynia",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "Allodynia is pain caused by a stimulus that ordinarily does not provoke pain. It is distinct from hyperalgesia, an increased response to a painful stimulus.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 34,
+    "question": "Which term describes an exaggerated response to a stimulus that is normally painful?",
+    "options": [
+      "Hyperalgesia",
+      "Analgesia",
+      "Anesthesia",
+      "Hypoesthesia"
+    ],
+    "correctAnswer": "Hyperalgesia",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Hyperalgesia is increased sensitivity to a painful stimulus, whereas allodynia refers to pain from a normally nonpainful stimulus.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 35,
+    "question": "A patient describes tingling or a pins-and-needles sensation without an external stimulus. Which term best describes the sensation?",
+    "options": [
+      "Anesthesia",
+      "Paresthesia",
+      "Analgesia",
+      "Syncope"
+    ],
+    "correctAnswer": "Paresthesia",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Paresthesia is an abnormal sensation such as tingling, prickling, or numbness, which may occur spontaneously or after stimulation.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 36,
+    "question": "Which term describes a temporary reduction in anxiety without necessarily producing unconsciousness?",
+    "options": [
+      "General anesthesia",
+      "Analgesia",
+      "Anxiolysis",
+      "Dysphagia"
+    ],
+    "correctAnswer": "Anxiolysis",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Anxiolysis is reduction of anxiety. It is conceptually distinct from analgesia, which concerns pain, and anesthesia, which concerns loss of sensation.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 37,
+    "question": "A patient is awake and can respond purposefully to verbal commands, but experiences reduced anxiety and altered awareness during a procedure. Which general sedation concept is being described?",
+    "options": [
+      "General anesthesia",
+      "Deep unconsciousness",
+      "Syncope",
+      "Minimal sedation"
+    ],
+    "correctAnswer": "Minimal sedation",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "Minimal sedation is a drug-induced state in which patients respond normally to verbal commands; this question tests terminology only, not medication selection or administration.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 38,
+    "question": "Which word describes pain arising from the teeth or supporting oral structures rather than from a non-dental source?",
+    "options": [
+      "Odontogenic",
+      "Idiopathic",
+      "Neuropathic",
+      "Referred"
+    ],
+    "correctAnswer": "Odontogenic",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Odontogenic pain originates from a tooth or its supporting structures. Distinguishing dental from non-dental sources is an important part of clinical diagnostic terminology.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Association of Endodontists — Glossary of Endodontic Terms",
+    "sourceUrl": "https://www.aae.org/specialty/clinical-resources/glossary-endodontic-terms/"
+  },
+  {
+    "id": 39,
+    "question": "A patient has pain perceived in a location different from the actual source because sensory pathways converge. Which general pain concept is this?",
+    "options": [
+      "Phantom pain",
+      "Referred pain",
+      "Allodynia",
+      "Paresthesia"
+    ],
+    "correctAnswer": "Referred pain",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "Referred pain is perceived at a site different from the source. Convergence of sensory pathways can make the source difficult to localize.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Association of Endodontists — Glossary of Endodontic Terms",
+    "sourceUrl": "https://www.aae.org/specialty/clinical-resources/glossary-endodontic-terms/"
+  },
+  {
+    "id": 40,
+    "question": "Which term identifies the subjective experience of an unpleasant sensory and emotional event associated with actual or potential tissue damage?",
+    "options": [
+      "Proprioception",
+      "Anesthesia",
+      "Pain",
+      "Aphasia"
+    ],
+    "correctAnswer": "Pain",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Pain is a sensory and emotional experience associated with, or resembling that associated with, actual or potential tissue damage.",
+    "tag": "Pharmacology & Pain Management",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 41,
+    "question": "A permanent tooth is completely displaced from its alveolar socket after trauma. Which injury term is correct?",
+    "options": [
+      "Intrusion",
+      "Subluxation",
+      "Extrusion",
+      "Avulsion"
+    ],
+    "correctAnswer": "Avulsion",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Avulsion is complete displacement of a tooth from its alveolar socket. Luxation injuries involve displacement or abnormal mobility while the tooth remains at least partly in the socket.",
+    "tag": "Emergency Care",
+    "sourceTitle": "International Association of Dental Traumatology Guidelines, endorsed by AAPD — Avulsion of Permanent Teeth",
+    "sourceUrl": "https://www.aapd.org/media/Policies_Guidelines/E_Avulsion.pdf"
+  },
+  {
+    "id": 42,
+    "question": "A tooth is displaced partially out of its socket in an axial direction, appearing elongated. Which injury is described?",
+    "options": [
+      "Extrusive luxation",
+      "Intrusive luxation",
+      "Concussion",
+      "Crown infraction"
+    ],
+    "correctAnswer": "Extrusive luxation",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Extrusive luxation is partial displacement of a tooth out of its socket. Intrusive luxation is displacement into the alveolar bone.",
+    "tag": "Emergency Care",
+    "sourceTitle": "International Association of Dental Traumatology Guidelines, endorsed by AAPD — Avulsion of Permanent Teeth",
+    "sourceUrl": "https://www.aapd.org/media/Policies_Guidelines/E_Avulsion.pdf"
+  },
+  {
+    "id": 43,
+    "question": "A tooth is displaced deeper into the alveolar socket after trauma. Which term applies?",
+    "options": [
+      "Avulsion",
+      "Intrusive luxation",
+      "Subluxation",
+      "Concussion"
+    ],
+    "correctAnswer": "Intrusive luxation",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Intrusive luxation involves displacement of a tooth into the alveolar bone. It differs from extrusion, in which the tooth is partially displaced outward.",
+    "tag": "Emergency Care",
+    "sourceTitle": "International Association of Dental Traumatology Guidelines, endorsed by AAPD — Avulsion of Permanent Teeth",
+    "sourceUrl": "https://www.aapd.org/media/Policies_Guidelines/E_Avulsion.pdf"
+  },
+  {
+    "id": 44,
+    "question": "A tooth has increased mobility and tenderness after trauma but no visible displacement from its socket. Which injury is most likely?",
+    "options": [
+      "Avulsion",
+      "Intrusion",
+      "Subluxation",
+      "Root fracture"
+    ],
+    "correctAnswer": "Subluxation",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Subluxation is a traumatic injury involving increased mobility and tenderness without displacement of the tooth from its socket.",
+    "tag": "Emergency Care",
+    "sourceTitle": "International Association of Dental Traumatology Guidelines, endorsed by AAPD — Avulsion of Permanent Teeth",
+    "sourceUrl": "https://www.aapd.org/media/Policies_Guidelines/E_Avulsion.pdf"
+  },
+  {
+    "id": 45,
+    "question": "A patient briefly loses consciousness during a dental visit, often following a stress-related reduction in cerebral perfusion. Which event is most consistent?",
+    "options": [
+      "Seizure",
+      "Anaphylaxis",
+      "Hypoglycemia",
+      "Syncope"
+    ],
+    "correctAnswer": "Syncope",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Syncope is a transient loss of consciousness due to temporary global cerebral hypoperfusion, followed by spontaneous recovery.",
+    "tag": "Emergency Care",
+    "sourceTitle": "American Dental Association — Medical Emergencies in the Dental Office",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/medical-emergencies-in-the-dental-office"
+  },
+  {
+    "id": 46,
+    "question": "A patient in a dental office develops sudden respiratory difficulty, hypotension, and signs of a severe systemic hypersensitivity response. Which emergency category is the primary concern?",
+    "options": [
+      "Anaphylaxis",
+      "Simple vasovagal response",
+      "Localized gingivitis",
+      "Postoperative sensitivity"
+    ],
+    "correctAnswer": "Anaphylaxis",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Anaphylaxis is a severe systemic hypersensitivity reaction that can affect airway, breathing, and circulation. It is a medical emergency requiring immediate professional response.",
+    "tag": "Emergency Care",
+    "sourceTitle": "American Dental Association — Medical Emergencies in the Dental Office",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/medical-emergencies-in-the-dental-office"
+  },
+  {
+    "id": 47,
+    "question": "Which term describes a fracture limited to the crown of a tooth without exposing dentin or pulp?",
+    "options": [
+      "Root fracture",
+      "Enamel infraction",
+      "Avulsion",
+      "Intrusion"
+    ],
+    "correctAnswer": "Enamel infraction",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An enamel infraction is an incomplete crack or craze line in enamel without loss of tooth structure; a crown fracture involves a more substantial break.",
+    "tag": "Emergency Care",
+    "sourceTitle": "International Association of Dental Traumatology Guidelines, endorsed by AAPD — Avulsion of Permanent Teeth",
+    "sourceUrl": "https://www.aapd.org/media/Policies_Guidelines/E_Avulsion.pdf"
+  },
+  {
+    "id": 48,
+    "question": "A dental injury causes a fracture that extends through enamel and dentin but does not expose the pulp. Which classification is most accurate?",
+    "options": [
+      "Complicated crown fracture",
+      "Root fracture",
+      "Uncomplicated crown fracture",
+      "Alveolar fracture"
+    ],
+    "correctAnswer": "Uncomplicated crown fracture",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "An uncomplicated crown fracture involves enamel and dentin without pulp exposure. A complicated crown fracture includes pulp exposure.",
+    "tag": "Emergency Care",
+    "sourceTitle": "International Association of Dental Traumatology Guidelines, endorsed by AAPD — Avulsion of Permanent Teeth",
+    "sourceUrl": "https://www.aapd.org/media/Policies_Guidelines/E_Avulsion.pdf"
+  },
+  {
+    "id": 49,
+    "question": "A patient suddenly experiences severe chest pressure and becomes pale and diaphoretic during a dental appointment. Which type of problem should be recognized as a potential medical emergency?",
+    "options": [
+      "Routine dentinal sensitivity",
+      "Localized plaque accumulation",
+      "Temporomandibular clicking",
+      "Possible acute cardiac event"
+    ],
+    "correctAnswer": "Possible acute cardiac event",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Chest pressure with systemic symptoms may indicate an acute cardiovascular event. Dental teams need systems to recognize distress and activate appropriate emergency response.",
+    "tag": "Emergency Care",
+    "sourceTitle": "American Dental Association — Medical Emergencies in the Dental Office",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/medical-emergencies-in-the-dental-office"
+  },
+  {
+    "id": 50,
+    "question": "A patient has swelling, erythema, and purulent drainage associated with an infected tooth and surrounding tissues. Which term describes a localized collection of pus?",
+    "options": [
+      "Abscess",
+      "Aphthous ulcer",
+      "Diastema",
+      "Leukoplakia"
+    ],
+    "correctAnswer": "Abscess",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "An abscess is a localized collection of pus associated with infection and inflammation. A periapical abscess is related to infection of pulpal origin.",
+    "tag": "Emergency Care",
+    "sourceTitle": "American Association of Endodontists — Glossary of Endodontic Terms",
+    "sourceUrl": "https://www.aae.org/specialty/clinical-resources/glossary-endodontic-terms/"
+  },
+  {
+    "id": 51,
+    "question": "A restoration is fabricated and completed directly within the prepared tooth during the appointment. Which classification applies?",
+    "options": [
+      "Indirect restoration",
+      "Direct restoration",
+      "Interim prosthesis",
+      "Fixed partial denture"
+    ],
+    "correctAnswer": "Direct restoration",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A direct restoration is placed in the patient's oral cavity rather than being fabricated entirely outside the mouth in a dental laboratory.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Materials for Direct Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-direct-restorations"
+  },
+  {
+    "id": 52,
+    "question": "A ceramic crown is fabricated from a digital design and then placed on a prepared tooth. Which restoration type is this?",
+    "options": [
+      "Direct restoration",
+      "Temporary dressing",
+      "Indirect restoration",
+      "Pit-and-fissure sealant"
+    ],
+    "correctAnswer": "Indirect restoration",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An indirect restoration is fabricated outside the oral cavity, often from an impression or digital scan, before being placed on the tooth.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Materials for Indirect Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations"
+  },
+  {
+    "id": 53,
+    "question": "Which restorative material is generally tooth-colored and consists of a resin matrix with inorganic filler particles?",
+    "options": [
+      "Dental amalgam",
+      "Zinc oxide eugenol",
+      "Gypsum",
+      "Resin-based composite"
+    ],
+    "correctAnswer": "Resin-based composite",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Resin-based composites contain an organic resin matrix and inorganic filler. They are commonly used for tooth-colored direct restorations.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Materials for Direct Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-direct-restorations"
+  },
+  {
+    "id": 54,
+    "question": "Which material is a metallic alloy historically used for direct restorations and commonly contains silver, tin, copper, and mercury?",
+    "options": [
+      "Dental amalgam",
+      "Glass ionomer",
+      "Porcelain",
+      "Acrylic resin"
+    ],
+    "correctAnswer": "Dental amalgam",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Dental amalgam is a metallic restorative alloy containing mercury combined with powdered metals such as silver, tin, and copper.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Materials for Direct Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-direct-restorations"
+  },
+  {
+    "id": 55,
+    "question": "A restorative material chemically interacts with tooth structure and can release fluoride. Which material family is most associated with these features?",
+    "options": [
+      "Zirconia ceramic",
+      "Glass ionomer cement",
+      "Gold alloy",
+      "Acrylic denture resin"
+    ],
+    "correctAnswer": "Glass ionomer cement",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Glass ionomer materials chemically bond to tooth structure and can release fluoride; their mechanical properties differ from resin composites and ceramics.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Materials for Direct Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-direct-restorations"
+  },
+  {
+    "id": 56,
+    "question": "A restoration covers the entire clinical crown of a tooth. Which prosthodontic term is most appropriate?",
+    "options": [
+      "Inlay",
+      "Onlay",
+      "Crown",
+      "Veneer"
+    ],
+    "correctAnswer": "Crown",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "A crown is an extracoronal restoration that covers much or all of the clinical crown to restore form and function.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Materials for Indirect Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations"
+  },
+  {
+    "id": 57,
+    "question": "A restoration is fabricated to fit within the cusps and internal walls of a prepared tooth without covering the cusps. Which term best describes it?",
+    "options": [
+      "Onlay",
+      "Full crown",
+      "Veneer",
+      "Inlay"
+    ],
+    "correctAnswer": "Inlay",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An inlay is an indirect intracoronal restoration that fits within the prepared tooth structure and does not cover the cusps.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Materials for Indirect Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations"
+  },
+  {
+    "id": 58,
+    "question": "A restoration extends over one or more cusps but does not cover the entire clinical crown. Which term is most accurate?",
+    "options": [
+      "Onlay",
+      "Inlay",
+      "Veneer",
+      "Complete denture"
+    ],
+    "correctAnswer": "Onlay",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An onlay is an indirect restoration that covers one or more cusps, extending beyond the intracoronal portion of the tooth.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Materials for Indirect Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations"
+  },
+  {
+    "id": 59,
+    "question": "A restorative procedure replaces missing tooth structure and protects the remaining tooth after extensive structural loss. Which purpose is most central to a crown?",
+    "options": [
+      "To measure periodontal pocket depth",
+      "To restore the shape, strength, and function of the tooth",
+      "To record the occlusal relationship",
+      "To replace the alveolar bone"
+    ],
+    "correctAnswer": "To restore the shape, strength, and function of the tooth",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A crown restores the form and function of a compromised tooth by covering the clinical crown; it does not replace supporting bone or diagnose periodontal disease.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Materials for Indirect Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations"
+  },
+  {
+    "id": 60,
+    "question": "A provisional restoration is placed for a limited period before a definitive prosthesis is delivered. What does provisional indicate?",
+    "options": [
+      "Permanent by definition",
+      "Fabricated only from metal",
+      "Intended for temporary use during an interim phase",
+      "Designed to replace the entire dentition"
+    ],
+    "correctAnswer": "Intended for temporary use during an interim phase",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A provisional restoration is intended for a limited period to support function or protect a tooth while definitive care is planned or completed.",
+    "tag": "Tooth Restorations",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 61,
+    "question": "Which bone forms the upper jaw and supports the maxillary teeth?",
+    "options": [
+      "Mandible",
+      "Zygomatic bone",
+      "Temporal bone",
+      "Maxilla"
+    ],
+    "correctAnswer": "Maxilla",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "The maxilla forms the upper jaw and contributes to the hard palate, nasal cavity, and orbital floor while supporting the maxillary teeth.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 62,
+    "question": "Which bone forms the lower jaw and contains the sockets for mandibular teeth?",
+    "options": [
+      "Mandible",
+      "Maxilla",
+      "Vomer",
+      "Palatine bone"
+    ],
+    "correctAnswer": "Mandible",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "The mandible is the movable lower jaw and contains the alveolar processes that support the mandibular teeth.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 63,
+    "question": "The temporomandibular joint connects which two structures?",
+    "options": [
+      "Maxilla and zygomatic bone",
+      "Mandibular condyle and temporal bone",
+      "Mandible and hyoid bone",
+      "Maxilla and nasal bone"
+    ],
+    "correctAnswer": "Mandibular condyle and temporal bone",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "The temporomandibular joint is formed between the mandibular condyle and the temporal bone, with an articular disc separating joint compartments.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 64,
+    "question": "Which cranial nerve provides the major sensory supply to the face and motor innervation to muscles of mastication?",
+    "options": [
+      "Facial nerve (VII)",
+      "Glossopharyngeal nerve (IX)",
+      "Trigeminal nerve (V)",
+      "Hypoglossal nerve (XII)"
+    ],
+    "correctAnswer": "Trigeminal nerve (V)",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "The trigeminal nerve is the primary sensory nerve of the face; its mandibular division also supplies motor fibers to the muscles of mastication.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 65,
+    "question": "Which branch of the trigeminal nerve carries motor fibers to the muscles of mastication?",
+    "options": [
+      "Ophthalmic division (V1)",
+      "Maxillary division (V2)",
+      "Facial nerve (VII)",
+      "Mandibular division (V3)"
+    ],
+    "correctAnswer": "Mandibular division (V3)",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "The mandibular division, V3, carries both sensory fibers and motor fibers to the muscles of mastication. V1 and V2 are sensory divisions.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 66,
+    "question": "Which salivary glands are located anterior and inferior to each ear and are the largest major salivary glands?",
+    "options": [
+      "Parotid glands",
+      "Sublingual glands",
+      "Submandibular glands",
+      "Minor labial glands"
+    ],
+    "correctAnswer": "Parotid glands",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "The parotid glands are the largest major salivary glands and lie near the anterior and inferior aspect of each ear.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 67,
+    "question": "Which anatomical structure forms the muscular posterior portion of the roof of the mouth?",
+    "options": [
+      "Hard palate",
+      "Soft palate",
+      "Alveolar ridge",
+      "Labial frenulum"
+    ],
+    "correctAnswer": "Soft palate",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "The soft palate is the posterior, muscular portion of the roof of the mouth and moves during swallowing and speech.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 68,
+    "question": "The small projection hanging from the posterior edge of the soft palate is called the:",
+    "options": [
+      "Lingual tonsil",
+      "Palatine ruga",
+      "Uvula",
+      "Frenulum"
+    ],
+    "correctAnswer": "Uvula",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "The uvula is the midline projection from the posterior border of the soft palate.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 69,
+    "question": "Which anatomical term describes the surface of a posterior tooth that faces the cheek?",
+    "options": [
+      "Lingual",
+      "Mesial",
+      "Distal",
+      "Buccal"
+    ],
+    "correctAnswer": "Buccal",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Buccal refers to the cheek-facing surface. Lingual refers to the tongue-facing surface, and mesial and distal describe positions relative to the dental arch midline.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 70,
+    "question": "Which structure is the passageway that transmits vessels and nerves through the mandible to branches supplying the teeth?",
+    "options": [
+      "Mandibular canal",
+      "Maxillary sinus",
+      "Incisive papilla",
+      "Pterygopalatine fossa"
+    ],
+    "correctAnswer": "Mandibular canal",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "The mandibular canal transmits the inferior alveolar neurovascular bundle through the mandible, with branches supplying mandibular teeth and related structures.",
+    "tag": "Head and Neck Anatomy",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 71,
+    "question": "Which intraoral radiograph is especially useful for viewing the crowns of upper and lower posterior teeth and their interproximal contacts on the same image?",
+    "options": [
+      "Periapical",
+      "Bitewing",
+      "Occlusal",
+      "Panoramic"
+    ],
+    "correctAnswer": "Bitewing",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Bitewing radiographs show the crowns of maxillary and mandibular teeth in the same image and are useful for evaluating interproximal regions and alveolar crest levels.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — X-Rays/Radiographs",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs"
+  },
+  {
+    "id": 72,
+    "question": "A radiograph is intended to display the entire tooth, including its root apex and surrounding periapical region. Which view is most appropriate by name?",
+    "options": [
+      "Bitewing",
+      "Occlusal",
+      "Periapical",
+      "Panoramic"
+    ],
+    "correctAnswer": "Periapical",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "A periapical radiograph is designed to show the entire tooth and the surrounding tissues near its root apex.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 73,
+    "question": "Which extraoral image displays both jaws and the teeth in a broad curved view on a single image?",
+    "options": [
+      "Bitewing",
+      "Periapical",
+      "Occlusal",
+      "Panoramic"
+    ],
+    "correctAnswer": "Panoramic",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "A panoramic radiograph portrays the maxilla, mandible, teeth, and nearby structures in a broad extraoral image.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 74,
+    "question": "A radiographic region appears dark because it allows more X-rays to reach the image receptor. Which term describes this appearance?",
+    "options": [
+      "Radiolucent",
+      "Radiopaque",
+      "Isodense",
+      "Hyperplastic"
+    ],
+    "correctAnswer": "Radiolucent",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Radiolucent structures attenuate fewer X-rays and appear darker on a conventional radiographic image. Radiopaque structures appear lighter.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — X-Rays/Radiographs",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs"
+  },
+  {
+    "id": 75,
+    "question": "A dense metallic restoration appears light on a conventional dental radiograph because it attenuates more X-rays. Which term applies?",
+    "options": [
+      "Radiolucent",
+      "Radiopaque",
+      "Radiotransparent",
+      "Hypodense"
+    ],
+    "correctAnswer": "Radiopaque",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Radiopaque materials attenuate X-rays more strongly and appear lighter than surrounding less-dense structures on a conventional radiograph.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 76,
+    "question": "Which imaging modality produces three-dimensional data using a cone-shaped X-ray beam and a detector rotating around the patient?",
+    "options": [
+      "Bitewing imaging",
+      "Panoramic imaging",
+      "Cone-beam computed tomography",
+      "Periapical imaging"
+    ],
+    "correctAnswer": "Cone-beam computed tomography",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Cone-beam computed tomography (CBCT) produces three-dimensional volumetric data of the maxillofacial region. Its use should be justified by the clinical question.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — X-Rays/Radiographs",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs"
+  },
+  {
+    "id": 77,
+    "question": "What does the ALARA principle emphasize in diagnostic radiography?",
+    "options": [
+      "Always use the highest resolution setting",
+      "Avoid all diagnostic imaging",
+      "Repeat images until they look ideal",
+      "Keep radiation exposure as low as reasonably achievable"
+    ],
+    "correctAnswer": "Keep radiation exposure as low as reasonably achievable",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "ALARA means As Low As Reasonably Achievable. Dental radiographs should be justified by clinical need and exposure minimized while obtaining diagnostically useful images.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — X-Rays/Radiographs",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs"
+  },
+  {
+    "id": 78,
+    "question": "Which statement about dental radiographs is most accurate?",
+    "options": [
+      "They supplement, but do not replace, clinical examination and history",
+      "They independently establish every diagnosis",
+      "They should be taken at identical intervals for every patient",
+      "They are unrelated to patient-specific risk"
+    ],
+    "correctAnswer": "They supplement, but do not replace, clinical examination and history",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "Radiographs are diagnostic aids and must be interpreted with clinical findings and patient history. Image selection and frequency should be individualized.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — X-Rays/Radiographs",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs"
+  },
+  {
+    "id": 79,
+    "question": "An image is designed to show a broad cross-sectional view of the maxilla or mandible, with the sensor positioned between the occlusal surfaces. Which type is described?",
+    "options": [
+      "Bitewing",
+      "Occlusal radiograph",
+      "Periapical radiograph",
+      "Cephalometric radiograph"
+    ],
+    "correctAnswer": "Occlusal radiograph",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An occlusal radiograph is made with the receptor held between the occluded teeth and can show a relatively broad region of the maxilla or mandible.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 80,
+    "question": "A standardized extraoral projection is used to evaluate skeletal and dental relationships and measurements of the head. Which image is described?",
+    "options": [
+      "Bitewing",
+      "Periapical",
+      "Cephalometric image",
+      "Occlusal"
+    ],
+    "correctAnswer": "Cephalometric image",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "A cephalometric image is a standardized extraoral projection used for measurements and scientific assessment of craniofacial relationships, commonly in orthodontic analysis.",
+    "tag": "Radiography",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 81,
+    "question": "Which material is commonly used to make a negative reproduction of oral structures before a dental cast is produced?",
+    "options": [
+      "Gypsum",
+      "Wax pattern",
+      "Impression material",
+      "Polishing compound"
+    ],
+    "correctAnswer": "Impression material",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An impression material records a negative form of oral structures. A positive cast or model can subsequently be produced from the impression.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 82,
+    "question": "Which material is commonly used to produce dental casts and dies after an impression is made?",
+    "options": [
+      "Gypsum product",
+      "Composite resin",
+      "Amalgam alloy",
+      "Gutta-percha"
+    ],
+    "correctAnswer": "Gypsum product",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Gypsum products are used to fabricate dental casts and dies, providing positive reproductions of teeth and oral structures.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 83,
+    "question": "A dental laboratory creates a wax form representing the intended shape of a restoration before casting or processing. What is this form called?",
+    "options": [
+      "Matrix band",
+      "Wax pattern",
+      "Pontic",
+      "Occlusal record"
+    ],
+    "correctAnswer": "Wax pattern",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A wax pattern is a positive wax replica of the restoration or component to be fabricated. It is used in several laboratory workflows.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 84,
+    "question": "Which term describes the positive reproduction of a prepared tooth, often used to fabricate an indirect restoration?",
+    "options": [
+      "Impression",
+      "Bite registration",
+      "Die",
+      "Provisional"
+    ],
+    "correctAnswer": "Die",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A die is a positive reproduction of an individual prepared tooth, allowing precise fabrication and evaluation of an indirect restoration.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 85,
+    "question": "A removable prosthesis fits poorly against the patient's supporting tissues. Which laboratory or prosthetic process replaces the tissue-side surface with new base material?",
+    "options": [
+      "Rebase",
+      "Polishing",
+      "Reline",
+      "Obturate"
+    ],
+    "correctAnswer": "Reline",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "Relining resurfaces the tissue side of a removable prosthesis to improve its adaptation. Rebasing replaces the denture base material while retaining the existing tooth arrangement.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 86,
+    "question": "A denture is processed again with replacement of its base material while retaining the existing artificial teeth. Which term applies?",
+    "options": [
+      "Reline",
+      "Rebase",
+      "Recontour",
+      "Reimplant"
+    ],
+    "correctAnswer": "Rebase",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "Rebasing replaces the base material of a denture while retaining the existing denture teeth. Relining primarily resurfaces the tissue side.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 87,
+    "question": "Which material is commonly used as a denture base and is often based on acrylic resin chemistry?",
+    "options": [
+      "Gypsum",
+      "Alginate",
+      "Acrylic resin",
+      "Dental wax"
+    ],
+    "correctAnswer": "Acrylic resin",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Acrylic resin is widely used in denture-base fabrication. Different acrylic formulations and processing methods are used in dental laboratories.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 88,
+    "question": "A digital workflow captures tooth geometry and uses computer software to design a restoration for automated fabrication. Which technology category is described?",
+    "options": [
+      "CAD/CAM",
+      "Electromyography",
+      "Fluoroscopy",
+      "Spirometry"
+    ],
+    "correctAnswer": "CAD/CAM",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Computer-aided design and computer-aided manufacturing (CAD/CAM) systems support digital design and fabrication of dental restorations.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Materials for Indirect Restorations",
+    "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations"
+  },
+  {
+    "id": 89,
+    "question": "Which term describes a record of the relationship between the maxillary and mandibular teeth when they contact?",
+    "options": [
+      "Impression tray",
+      "Occlusal registration",
+      "Periodontal chart",
+      "Pulp vitality record"
+    ],
+    "correctAnswer": "Occlusal registration",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "An occlusal registration records the relationship between the maxillary and mandibular arches when the teeth or registration rims are in a specified relationship.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 90,
+    "question": "A material is placed in a tray to capture the form of oral tissues and then hardens into a negative reproduction. Which broad material function is being performed?",
+    "options": [
+      "Restorative cementation",
+      "Radiographic contrast",
+      "Impression making",
+      "Pulp testing"
+    ],
+    "correctAnswer": "Impression making",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Impression materials record negative reproductions of oral tissues and teeth; the impression can be used to produce casts or guide laboratory fabrication.",
+    "tag": "Dental Laboratory Materials and Procedures",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 91,
+    "question": "Which description best distinguishes gingivitis from periodontitis?",
+    "options": [
+      "Gingivitis involves gingival inflammation without attachment loss; periodontitis includes loss of supporting attachment",
+      "Gingivitis always destroys alveolar bone",
+      "Periodontitis affects only enamel",
+      "They are interchangeable terms"
+    ],
+    "correctAnswer": "Gingivitis involves gingival inflammation without attachment loss; periodontitis includes loss of supporting attachment",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "Gingivitis is inflammation limited to the gingiva without periodontal attachment loss. Periodontitis involves destruction of supporting attachment and may include alveolar bone loss.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "National Institute of Dental and Craniofacial Research — Periodontal (Gum) Disease",
+    "sourceUrl": "https://www.nidcr.nih.gov/health-info/gum-disease"
+  },
+  {
+    "id": 92,
+    "question": "A patient has mineralized deposits attached to the tooth surface that cannot be removed by ordinary brushing. What is the common dental term for this material?",
+    "options": [
+      "Pellicle",
+      "Calculus",
+      "Dentin",
+      "Cementum"
+    ],
+    "correctAnswer": "Calculus",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Calculus is mineralized plaque that adheres to tooth surfaces. It is also commonly called tartar.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "National Institute of Dental and Craniofacial Research — Periodontal (Gum) Disease",
+    "sourceUrl": "https://www.nidcr.nih.gov/health-info/gum-disease"
+  },
+  {
+    "id": 93,
+    "question": "Which term describes the soft, structured microbial community that accumulates on teeth and can contribute to caries and periodontal inflammation?",
+    "options": [
+      "Cementum",
+      "Pulp",
+      "Dental plaque biofilm",
+      "Alveolar mucosa"
+    ],
+    "correctAnswer": "Dental plaque biofilm",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Dental plaque is a biofilm composed of microorganisms and their products that adheres to tooth surfaces and can contribute to oral disease.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "National Institute of Dental and Craniofacial Research — Tooth Decay",
+    "sourceUrl": "https://www.nidcr.nih.gov/health-info/tooth-decay"
+  },
+  {
+    "id": 94,
+    "question": "A white, noncavitated enamel lesion develops after repeated acid challenges and mineral loss. Which process best explains the early change?",
+    "options": [
+      "Hypercementosis",
+      "Ankylosis",
+      "Pulp calcification",
+      "Enamel demineralization"
+    ],
+    "correctAnswer": "Enamel demineralization",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Early caries involves net mineral loss from enamel after repeated acidic conditions. At this stage, remineralization may still restore some mineral before cavitation occurs.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "National Institute of Dental and Craniofacial Research — Tooth Decay",
+    "sourceUrl": "https://www.nidcr.nih.gov/health-info/tooth-decay"
+  },
+  {
+    "id": 95,
+    "question": "Which term refers to inflammation of the dental pulp?",
+    "options": [
+      "Pulpitis",
+      "Periodontitis",
+      "Pericoronitis",
+      "Stomatitis"
+    ],
+    "correctAnswer": "Pulpitis",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Pulpitis is inflammation of the dental pulp, which contains connective tissue, blood vessels, and nerve tissue within the tooth.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Association of Endodontists — Glossary of Endodontic Terms",
+    "sourceUrl": "https://www.aae.org/specialty/clinical-resources/glossary-endodontic-terms/"
+  },
+  {
+    "id": 96,
+    "question": "A dentist documents inflammation around the crown of a partially erupted tooth. Which term is most specific?",
+    "options": [
+      "Pulpitis",
+      "Pericoronitis",
+      "Glossitis",
+      "Sialadenitis"
+    ],
+    "correctAnswer": "Pericoronitis",
+    "category": "Dental Terminology",
+    "difficulty": "Hard",
+    "explanation": "Pericoronitis is inflammation of soft tissue around the crown of a partially erupted tooth, frequently involving a third molar region.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 97,
+    "question": "A patient has reduced salivary secretion and persistent oral dryness. Which term names this condition?",
+    "options": [
+      "Dysgeusia",
+      "Dysphagia",
+      "Xerostomia",
+      "Halitosis"
+    ],
+    "correctAnswer": "Xerostomia",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Xerostomia is the subjective sensation of dry mouth, often associated with reduced salivary secretion and increased risk of oral complications.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 98,
+    "question": "Which term describes the biting surfaces of premolars and molars?",
+    "options": [
+      "Incisal",
+      "Lingual",
+      "Buccal",
+      "Occlusal"
+    ],
+    "correctAnswer": "Occlusal",
+    "category": "Dental Terminology",
+    "difficulty": "Easy",
+    "explanation": "Occlusal refers to the biting or chewing surfaces of posterior teeth. Incisal refers to the cutting edges of anterior teeth.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 99,
+    "question": "A tooth has a narrow groove on the occlusal surface where developmental lobes meet. Which general anatomical term describes a pointed or rounded elevation on a tooth crown?",
+    "options": [
+      "Cusp",
+      "Sulcus",
+      "Fossa",
+      "Cingulum"
+    ],
+    "correctAnswer": "Cusp",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "A cusp is a pointed or rounded eminence on or near the masticating surface of a tooth. Cusps contribute to occlusal anatomy.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  },
+  {
+    "id": 100,
+    "question": "Which term describes the complete set of teeth present in the dental arches at a given stage of development?",
+    "options": [
+      "Occlusion",
+      "Dentition",
+      "Periodontium",
+      "Alveolus"
+    ],
+    "correctAnswer": "Dentition",
+    "category": "Dental Terminology",
+    "difficulty": "Medium",
+    "explanation": "Dentition refers to the teeth in the dental arch. It may be described as primary, transitional or mixed, or permanent dentition.",
+    "tag": "Comprehensive Dental Care and Dental Specialties",
+    "sourceTitle": "American Dental Association — Glossary of Dental Terms",
+    "sourceUrl": "https://www.ada.org/publications/cdt/glossary-dental-terms"
+  }
+]
