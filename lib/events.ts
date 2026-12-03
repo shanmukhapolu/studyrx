@@ -1,4 +1,4 @@
-import { MessageSquareText, Heart, Apple, SpellCheck2, SquareActivity, Stethoscope, Library, Earth, Calculator, Smile } from "lucide-react";
+import { MessageSquareText, SpellCheck2, SquareActivity, Stethoscope, Library, Earth, Calculator, Smile } from "lucide-react";
 
 export interface HosaEvent {
   id: string;
@@ -75,19 +75,13 @@ export const HOSA_EVENTS: HosaEvent[] = [
     published: false,
   },
   {
-    id: "pharmacology",
-    name: "Pharmacology",
-    description: "Assess knowledge of drug classifications, mechanisms of action, therapeutic uses, side effects, and safe medication practices",
-    icon: Pill,
-    questionBankFile: "/questions/pharmacology.json"
-  },
-  {
     id: "dental-terminology",
     name: "Dental Terminology",
-    description: "Assess knowledge of dental anatomy, procedures, diseases, and terminology used in oral health care",
+    description: "Assess knowledge of dental terminology, comprehensive dental care, specialties, instruments, oral anatomy, restorations, radiography, emergencies, and dental laboratory materials and procedures.",
     icon: Smile,
-    questionBankFile: "/questions/dental-terminology.json"
-  }*/
+    questionBankFile: "/questions/dental-terminology.json",
+    published: false,
+  },
 ];
 
 export const HOSA_EVENTS_DISPLAY_ORDER: HosaEvent[] = [...HOSA_EVENTS].sort((a, b) => {
