@@ -4,9 +4,9 @@
     "question": "A patient needs evaluation of oral health, routine preventive services, and coordination of referrals to specialists. Which dental professional most commonly provides this broad scope of care?",
     "options": [
       "General dentist",
-      "Oral pathologist",
       "Dental laboratory technician",
-      "Oral radiologist"
+      "Oral radiologist",
+      "Oral pathologist"
     ],
     "correctAnswer": "General dentist",
     "category": "Dental Terminology",
@@ -20,10 +20,10 @@
     "id": 2,
     "question": "Which specialist focuses on diseases of the dental pulp and tissues surrounding the tooth root?",
     "options": [
-      "Periodontist",
+      "Prosthodontist",
       "Endodontist",
-      "Orthodontist",
-      "Prosthodontist"
+      "Periodontist",
+      "Orthodontist"
     ],
     "correctAnswer": "Endodontist",
     "category": "Dental Terminology",
@@ -54,9 +54,9 @@
     "id": 4,
     "question": "A patient has progressive loss of periodontal attachment and supporting alveolar bone. Which specialist focuses on these supporting tissues?",
     "options": [
-      "Endodontist",
       "Oral radiologist",
       "Prosthodontist",
+      "Endodontist",
       "Periodontist"
     ],
     "correctAnswer": "Periodontist",
@@ -72,9 +72,9 @@
     "question": "Which dental specialty focuses on replacing missing teeth and restoring oral function with prostheses?",
     "options": [
       "Prosthodontics",
+      "Orthodontics",
       "Endodontics",
-      "Oral pathology",
-      "Orthodontics"
+      "Oral pathology"
     ],
     "correctAnswer": "Prosthodontics",
     "category": "Dental Terminology",
@@ -105,10 +105,10 @@
     "id": 7,
     "question": "Which specialist's practice is focused on the oral health of infants, children, and adolescents, including patients with special health care needs?",
     "options": [
-      "Endodontist",
       "Prosthodontist",
+      "Oral radiologist",
       "Pediatric dentist",
-      "Oral radiologist"
+      "Endodontist"
     ],
     "correctAnswer": "Pediatric dentist",
     "category": "Dental Terminology",
@@ -122,9 +122,9 @@
     "id": 8,
     "question": "A tooth-colored shell is bonded to the facial surface of an anterior tooth primarily to alter its appearance. Which restorative option is described?",
     "options": [
+      "Periodontal splint",
       "Full denture",
       "Implant fixture",
-      "Periodontal splint",
       "Veneer"
     ],
     "correctAnswer": "Veneer",
@@ -156,10 +156,10 @@
     "id": 10,
     "question": "In a fixed partial denture, what is the role of an abutment tooth?",
     "options": [
-      "It replaces the missing tooth in the gap",
-      "It provides support or retention for the prosthesis",
       "It forms the gingival margin",
-      "It records the opposing arch"
+      "It provides support or retention for the prosthesis",
+      "It records the opposing arch",
+      "It replaces the missing tooth in the gap"
     ],
     "correctAnswer": "It provides support or retention for the prosthesis",
     "category": "Dental Terminology",
@@ -173,10 +173,10 @@
     "id": 11,
     "question": "Which implant design is placed within the alveolar or basal jawbone?",
     "options": [
+      "Submucosal",
       "Eposteal",
-      "Transosteal",
       "Endosteal",
-      "Submucosal"
+      "Transosteal"
     ],
     "correctAnswer": "Endosteal",
     "category": "Dental Terminology",
@@ -208,9 +208,9 @@
     "question": "A patient has an unerupted third molar positioned against adjacent bone and unlikely to erupt normally. Which descriptor applies?",
     "options": [
       "Impacted tooth",
-      "Supernumerary tooth",
       "Avulsed tooth",
-      "Ankylosed tooth"
+      "Ankylosed tooth",
+      "Supernumerary tooth"
     ],
     "correctAnswer": "Impacted tooth",
     "category": "Dental Terminology",
@@ -224,10 +224,10 @@
     "id": 14,
     "question": "A dental office laboratory fabricates a crown outside the patient's mouth from a digital scan. How is this procedure classified?",
     "options": [
-      "Direct",
+      "Palliative",
       "Indirect",
-      "Prophylactic",
-      "Palliative"
+      "Direct",
+      "Prophylactic"
     ],
     "correctAnswer": "Indirect",
     "category": "Dental Terminology",
@@ -258,9 +258,9 @@
     "id": 16,
     "question": "A tooth's supporting tissues include gingiva, periodontal ligament, cementum, and alveolar bone. What collective term describes these structures?",
     "options": [
-      "Pulp complex",
       "Dentinal tubules",
       "Oral mucosa",
+      "Pulp complex",
       "Periodontium"
     ],
     "correctAnswer": "Periodontium",
@@ -276,9 +276,9 @@
     "question": "A patient has a persistent inflammatory lesion at the apex of a tooth associated with pulpal disease. Which specialty most directly evaluates the pulpal and periapical diagnosis?",
     "options": [
       "Endodontics",
+      "Dental public health",
       "Orthodontics",
-      "Prosthodontics",
-      "Dental public health"
+      "Prosthodontics"
     ],
     "correctAnswer": "Endodontics",
     "category": "Dental Terminology",
@@ -309,10 +309,10 @@
     "id": 19,
     "question": "The visible portion of a tooth above the surrounding gingiva is called the:",
     "options": [
-      "Anatomical root",
       "Pulp chamber",
+      "Apical foramen",
       "Clinical crown",
-      "Apical foramen"
+      "Anatomical root"
     ],
     "correctAnswer": "Clinical crown",
     "category": "Dental Terminology",
@@ -326,9 +326,9 @@
     "id": 20,
     "question": "Which structure connects the tooth root to the surrounding alveolar bone and helps absorb functional forces?",
     "options": [
+      "Cementum",
       "Enamel",
       "Pulp",
-      "Cementum",
       "Periodontal ligament"
     ],
     "correctAnswer": "Periodontal ligament",
@@ -360,10 +360,10 @@
     "id": 22,
     "question": "Which instrument is designed with a fine working end to detect surface irregularities and evaluate tooth surfaces during an examination?",
     "options": [
-      "Burnisher",
-      "Explorer",
       "Amalgam carrier",
-      "Impression tray"
+      "Explorer",
+      "Impression tray",
+      "Burnisher"
     ],
     "correctAnswer": "Explorer",
     "category": "Dental Terminology",
@@ -377,10 +377,10 @@
     "id": 23,
     "question": "A marked, slender instrument is used to assess the depth of the gingival sulcus or periodontal pocket. Which instrument is it?",
     "options": [
+      "Burnisher",
       "Excavator",
-      "Condenser",
       "Periodontal probe",
-      "Burnisher"
+      "Condenser"
     ],
     "correctAnswer": "Periodontal probe",
     "category": "Dental Terminology",
@@ -412,9 +412,9 @@
     "question": "A clinician removes soft carious dentin from a prepared cavity using a spoon-shaped hand instrument. Which instrument is most likely?",
     "options": [
       "Spoon excavator",
-      "Mouth mirror",
       "Periodontal probe",
-      "Articulator"
+      "Articulator",
+      "Mouth mirror"
     ],
     "correctAnswer": "Spoon excavator",
     "category": "Dental Terminology",
@@ -428,10 +428,10 @@
     "id": 26,
     "question": "Which instrument is specifically designed to remove mineralized deposits from tooth surfaces?",
     "options": [
-      "Impression spatula",
+      "Crown remover",
       "Scaler",
-      "Amalgam well",
-      "Crown remover"
+      "Impression spatula",
+      "Amalgam well"
     ],
     "correctAnswer": "Scaler",
     "category": "Dental Terminology",
@@ -462,9 +462,9 @@
     "id": 28,
     "question": "Which instrument is used to carry and place a restorative material into a prepared cavity?",
     "options": [
-      "Periodontal probe",
       "Mouth mirror",
       "Explorer",
+      "Periodontal probe",
       "Amalgam carrier"
     ],
     "correctAnswer": "Amalgam carrier",
@@ -480,9 +480,9 @@
     "question": "Which device is used to hold and orient maxillary and mandibular casts to reproduce their relationship?",
     "options": [
       "Articulator",
+      "Excavator",
       "Evacuator tip",
-      "Scaler",
-      "Excavator"
+      "Scaler"
     ],
     "correctAnswer": "Articulator",
     "category": "Dental Terminology",
@@ -513,10 +513,10 @@
     "id": 31,
     "question": "Which term means relief from pain without necessarily producing loss of sensation in all modalities?",
     "options": [
-      "Anesthesia",
-      "Analgesia",
       "Paresthesia",
-      "Dysesthesia"
+      "Dysesthesia",
+      "Analgesia",
+      "Anesthesia"
     ],
     "correctAnswer": "Analgesia",
     "category": "Dental Terminology",
@@ -530,10 +530,10 @@
     "id": 32,
     "question": "Which term refers to loss of sensation, including the ability to perceive pain, in a defined region or more broadly?",
     "options": [
+      "Allodynia",
       "Analgesia",
       "Hyperalgesia",
-      "Anesthesia",
-      "Allodynia"
+      "Anesthesia"
     ],
     "correctAnswer": "Anesthesia",
     "category": "Dental Terminology",
@@ -547,10 +547,10 @@
     "id": 33,
     "question": "A patient reports pain from a normally nonpainful light touch. Which sensory term describes this phenomenon?",
     "options": [
+      "Allodynia",
       "Hyperesthesia",
       "Paresthesia",
-      "Hypoalgesia",
-      "Allodynia"
+      "Hypoalgesia"
     ],
     "correctAnswer": "Allodynia",
     "category": "Dental Terminology",
@@ -564,10 +564,10 @@
     "id": 34,
     "question": "Which term describes an exaggerated response to a stimulus that is normally painful?",
     "options": [
-      "Hyperalgesia",
-      "Analgesia",
       "Anesthesia",
-      "Hypoesthesia"
+      "Hyperalgesia",
+      "Hypoesthesia",
+      "Analgesia"
     ],
     "correctAnswer": "Hyperalgesia",
     "category": "Dental Terminology",
@@ -581,10 +581,10 @@
     "id": 35,
     "question": "A patient describes tingling or a pins-and-needles sensation without an external stimulus. Which term best describes the sensation?",
     "options": [
+      "Syncope",
       "Anesthesia",
       "Paresthesia",
-      "Analgesia",
-      "Syncope"
+      "Analgesia"
     ],
     "correctAnswer": "Paresthesia",
     "category": "Dental Terminology",
@@ -600,8 +600,8 @@
     "options": [
       "General anesthesia",
       "Analgesia",
-      "Anxiolysis",
-      "Dysphagia"
+      "Dysphagia",
+      "Anxiolysis"
     ],
     "correctAnswer": "Anxiolysis",
     "category": "Dental Terminology",
@@ -615,10 +615,10 @@
     "id": 37,
     "question": "A patient is awake and can respond purposefully to verbal commands, but experiences reduced anxiety and altered awareness during a procedure. Which general sedation concept is being described?",
     "options": [
-      "General anesthesia",
+      "Minimal sedation",
       "Deep unconsciousness",
       "Syncope",
-      "Minimal sedation"
+      "General anesthesia"
     ],
     "correctAnswer": "Minimal sedation",
     "category": "Dental Terminology",
@@ -632,10 +632,10 @@
     "id": 38,
     "question": "Which word describes pain arising from the teeth or supporting oral structures rather than from a non-dental source?",
     "options": [
+      "Referred",
       "Odontogenic",
       "Idiopathic",
-      "Neuropathic",
-      "Referred"
+      "Neuropathic"
     ],
     "correctAnswer": "Odontogenic",
     "category": "Dental Terminology",
@@ -650,8 +650,8 @@
     "question": "A patient has pain perceived in a location different from the actual source because sensory pathways converge. Which general pain concept is this?",
     "options": [
       "Phantom pain",
-      "Referred pain",
       "Allodynia",
+      "Referred pain",
       "Paresthesia"
     ],
     "correctAnswer": "Referred pain",
@@ -666,10 +666,10 @@
     "id": 40,
     "question": "Which term identifies the subjective experience of an unpleasant sensory and emotional event associated with actual or potential tissue damage?",
     "options": [
-      "Proprioception",
       "Anesthesia",
-      "Pain",
-      "Aphasia"
+      "Aphasia",
+      "Proprioception",
+      "Pain"
     ],
     "correctAnswer": "Pain",
     "category": "Dental Terminology",
@@ -683,10 +683,10 @@
     "id": 41,
     "question": "A permanent tooth is completely displaced from its alveolar socket after trauma. Which injury term is correct?",
     "options": [
-      "Intrusion",
-      "Subluxation",
+      "Avulsion",
       "Extrusion",
-      "Avulsion"
+      "Intrusion",
+      "Subluxation"
     ],
     "correctAnswer": "Avulsion",
     "category": "Dental Terminology",
@@ -700,8 +700,8 @@
     "id": 42,
     "question": "A tooth is displaced partially out of its socket in an axial direction, appearing elongated. Which injury is described?",
     "options": [
-      "Extrusive luxation",
       "Intrusive luxation",
+      "Extrusive luxation",
       "Concussion",
       "Crown infraction"
     ],
@@ -717,10 +717,10 @@
     "id": 43,
     "question": "A tooth is displaced deeper into the alveolar socket after trauma. Which term applies?",
     "options": [
-      "Avulsion",
-      "Intrusive luxation",
       "Subluxation",
-      "Concussion"
+      "Concussion",
+      "Intrusive luxation",
+      "Avulsion"
     ],
     "correctAnswer": "Intrusive luxation",
     "category": "Dental Terminology",
@@ -734,10 +734,10 @@
     "id": 44,
     "question": "A tooth has increased mobility and tenderness after trauma but no visible displacement from its socket. Which injury is most likely?",
     "options": [
+      "Root fracture",
       "Avulsion",
       "Intrusion",
-      "Subluxation",
-      "Root fracture"
+      "Subluxation"
     ],
     "correctAnswer": "Subluxation",
     "category": "Dental Terminology",
@@ -751,10 +751,10 @@
     "id": 45,
     "question": "A patient briefly loses consciousness during a dental visit, often following a stress-related reduction in cerebral perfusion. Which event is most consistent?",
     "options": [
+      "Syncope",
       "Seizure",
       "Anaphylaxis",
-      "Hypoglycemia",
-      "Syncope"
+      "Hypoglycemia"
     ],
     "correctAnswer": "Syncope",
     "category": "Dental Terminology",
@@ -768,10 +768,10 @@
     "id": 46,
     "question": "A patient in a dental office develops sudden respiratory difficulty, hypotension, and signs of a severe systemic hypersensitivity response. Which emergency category is the primary concern?",
     "options": [
-      "Anaphylaxis",
-      "Simple vasovagal response",
       "Localized gingivitis",
-      "Postoperative sensitivity"
+      "Anaphylaxis",
+      "Postoperative sensitivity",
+      "Simple vasovagal response"
     ],
     "correctAnswer": "Anaphylaxis",
     "category": "Dental Terminology",
@@ -785,10 +785,10 @@
     "id": 47,
     "question": "Which term describes a fracture limited to the crown of a tooth without exposing dentin or pulp?",
     "options": [
+      "Intrusion",
       "Root fracture",
       "Enamel infraction",
-      "Avulsion",
-      "Intrusion"
+      "Avulsion"
     ],
     "correctAnswer": "Enamel infraction",
     "category": "Dental Terminology",
@@ -804,8 +804,8 @@
     "options": [
       "Complicated crown fracture",
       "Root fracture",
-      "Uncomplicated crown fracture",
-      "Alveolar fracture"
+      "Alveolar fracture",
+      "Uncomplicated crown fracture"
     ],
     "correctAnswer": "Uncomplicated crown fracture",
     "category": "Dental Terminology",
@@ -819,10 +819,10 @@
     "id": 49,
     "question": "A patient suddenly experiences severe chest pressure and becomes pale and diaphoretic during a dental appointment. Which type of problem should be recognized as a potential medical emergency?",
     "options": [
-      "Routine dentinal sensitivity",
+      "Possible acute cardiac event",
       "Localized plaque accumulation",
       "Temporomandibular clicking",
-      "Possible acute cardiac event"
+      "Routine dentinal sensitivity"
     ],
     "correctAnswer": "Possible acute cardiac event",
     "category": "Dental Terminology",
@@ -836,10 +836,10 @@
     "id": 50,
     "question": "A patient has swelling, erythema, and purulent drainage associated with an infected tooth and surrounding tissues. Which term describes a localized collection of pus?",
     "options": [
+      "Leukoplakia",
       "Abscess",
       "Aphthous ulcer",
-      "Diastema",
-      "Leukoplakia"
+      "Diastema"
     ],
     "correctAnswer": "Abscess",
     "category": "Dental Terminology",
@@ -854,8 +854,8 @@
     "question": "A restoration is fabricated and completed directly within the prepared tooth during the appointment. Which classification applies?",
     "options": [
       "Indirect restoration",
-      "Direct restoration",
       "Interim prosthesis",
+      "Direct restoration",
       "Fixed partial denture"
     ],
     "correctAnswer": "Direct restoration",
@@ -870,10 +870,10 @@
     "id": 52,
     "question": "A ceramic crown is fabricated from a digital design and then placed on a prepared tooth. Which restoration type is this?",
     "options": [
-      "Direct restoration",
       "Temporary dressing",
-      "Indirect restoration",
-      "Pit-and-fissure sealant"
+      "Pit-and-fissure sealant",
+      "Direct restoration",
+      "Indirect restoration"
     ],
     "correctAnswer": "Indirect restoration",
     "category": "Dental Terminology",
@@ -887,10 +887,10 @@
     "id": 53,
     "question": "Which restorative material is generally tooth-colored and consists of a resin matrix with inorganic filler particles?",
     "options": [
-      "Dental amalgam",
-      "Zinc oxide eugenol",
+      "Resin-based composite",
       "Gypsum",
-      "Resin-based composite"
+      "Dental amalgam",
+      "Zinc oxide eugenol"
     ],
     "correctAnswer": "Resin-based composite",
     "category": "Dental Terminology",
@@ -904,8 +904,8 @@
     "id": 54,
     "question": "Which material is a metallic alloy historically used for direct restorations and commonly contains silver, tin, copper, and mercury?",
     "options": [
-      "Dental amalgam",
       "Glass ionomer",
+      "Dental amalgam",
       "Porcelain",
       "Acrylic resin"
     ],
@@ -921,10 +921,10 @@
     "id": 55,
     "question": "A restorative material chemically interacts with tooth structure and can release fluoride. Which material family is most associated with these features?",
     "options": [
-      "Zirconia ceramic",
-      "Glass ionomer cement",
       "Gold alloy",
-      "Acrylic denture resin"
+      "Acrylic denture resin",
+      "Glass ionomer cement",
+      "Zirconia ceramic"
     ],
     "correctAnswer": "Glass ionomer cement",
     "category": "Dental Terminology",
@@ -938,10 +938,10 @@
     "id": 56,
     "question": "A restoration covers the entire clinical crown of a tooth. Which prosthodontic term is most appropriate?",
     "options": [
+      "Veneer",
       "Inlay",
       "Onlay",
-      "Crown",
-      "Veneer"
+      "Crown"
     ],
     "correctAnswer": "Crown",
     "category": "Dental Terminology",
@@ -955,10 +955,10 @@
     "id": 57,
     "question": "A restoration is fabricated to fit within the cusps and internal walls of a prepared tooth without covering the cusps. Which term best describes it?",
     "options": [
+      "Inlay",
       "Onlay",
       "Full crown",
-      "Veneer",
-      "Inlay"
+      "Veneer"
     ],
     "correctAnswer": "Inlay",
     "category": "Dental Terminology",
@@ -972,10 +972,10 @@
     "id": 58,
     "question": "A restoration extends over one or more cusps but does not cover the entire clinical crown. Which term is most accurate?",
     "options": [
-      "Onlay",
-      "Inlay",
       "Veneer",
-      "Complete denture"
+      "Onlay",
+      "Complete denture",
+      "Inlay"
     ],
     "correctAnswer": "Onlay",
     "category": "Dental Terminology",
@@ -989,10 +989,10 @@
     "id": 59,
     "question": "A restorative procedure replaces missing tooth structure and protects the remaining tooth after extensive structural loss. Which purpose is most central to a crown?",
     "options": [
+      "To replace the alveolar bone",
       "To measure periodontal pocket depth",
       "To restore the shape, strength, and function of the tooth",
-      "To record the occlusal relationship",
-      "To replace the alveolar bone"
+      "To record the occlusal relationship"
     ],
     "correctAnswer": "To restore the shape, strength, and function of the tooth",
     "category": "Dental Terminology",
@@ -1008,8 +1008,8 @@
     "options": [
       "Permanent by definition",
       "Fabricated only from metal",
-      "Intended for temporary use during an interim phase",
-      "Designed to replace the entire dentition"
+      "Designed to replace the entire dentition",
+      "Intended for temporary use during an interim phase"
     ],
     "correctAnswer": "Intended for temporary use during an interim phase",
     "category": "Dental Terminology",
@@ -1023,10 +1023,10 @@
     "id": 61,
     "question": "Which bone forms the upper jaw and supports the maxillary teeth?",
     "options": [
-      "Mandible",
+      "Maxilla",
       "Zygomatic bone",
       "Temporal bone",
-      "Maxilla"
+      "Mandible"
     ],
     "correctAnswer": "Maxilla",
     "category": "Dental Terminology",
@@ -1040,10 +1040,10 @@
     "id": 62,
     "question": "Which bone forms the lower jaw and contains the sockets for mandibular teeth?",
     "options": [
+      "Palatine bone",
       "Mandible",
       "Maxilla",
-      "Vomer",
-      "Palatine bone"
+      "Vomer"
     ],
     "correctAnswer": "Mandible",
     "category": "Dental Terminology",
@@ -1058,8 +1058,8 @@
     "question": "The temporomandibular joint connects which two structures?",
     "options": [
       "Maxilla and zygomatic bone",
-      "Mandibular condyle and temporal bone",
       "Mandible and hyoid bone",
+      "Mandibular condyle and temporal bone",
       "Maxilla and nasal bone"
     ],
     "correctAnswer": "Mandibular condyle and temporal bone",
@@ -1074,10 +1074,10 @@
     "id": 64,
     "question": "Which cranial nerve provides the major sensory supply to the face and motor innervation to muscles of mastication?",
     "options": [
-      "Facial nerve (VII)",
       "Glossopharyngeal nerve (IX)",
-      "Trigeminal nerve (V)",
-      "Hypoglossal nerve (XII)"
+      "Hypoglossal nerve (XII)",
+      "Facial nerve (VII)",
+      "Trigeminal nerve (V)"
     ],
     "correctAnswer": "Trigeminal nerve (V)",
     "category": "Dental Terminology",
@@ -1091,10 +1091,10 @@
     "id": 65,
     "question": "Which branch of the trigeminal nerve carries motor fibers to the muscles of mastication?",
     "options": [
-      "Ophthalmic division (V1)",
-      "Maxillary division (V2)",
+      "Mandibular division (V3)",
       "Facial nerve (VII)",
-      "Mandibular division (V3)"
+      "Ophthalmic division (V1)",
+      "Maxillary division (V2)"
     ],
     "correctAnswer": "Mandibular division (V3)",
     "category": "Dental Terminology",
@@ -1108,8 +1108,8 @@
     "id": 66,
     "question": "Which salivary glands are located anterior and inferior to each ear and are the largest major salivary glands?",
     "options": [
-      "Parotid glands",
       "Sublingual glands",
+      "Parotid glands",
       "Submandibular glands",
       "Minor labial glands"
     ],
@@ -1125,10 +1125,10 @@
     "id": 67,
     "question": "Which anatomical structure forms the muscular posterior portion of the roof of the mouth?",
     "options": [
-      "Hard palate",
-      "Soft palate",
       "Alveolar ridge",
-      "Labial frenulum"
+      "Labial frenulum",
+      "Soft palate",
+      "Hard palate"
     ],
     "correctAnswer": "Soft palate",
     "category": "Dental Terminology",
@@ -1142,10 +1142,10 @@
     "id": 68,
     "question": "The small projection hanging from the posterior edge of the soft palate is called the:",
     "options": [
+      "Frenulum",
       "Lingual tonsil",
       "Palatine ruga",
-      "Uvula",
-      "Frenulum"
+      "Uvula"
     ],
     "correctAnswer": "Uvula",
     "category": "Dental Terminology",
@@ -1159,10 +1159,10 @@
     "id": 69,
     "question": "Which anatomical term describes the surface of a posterior tooth that faces the cheek?",
     "options": [
+      "Buccal",
       "Lingual",
       "Mesial",
-      "Distal",
-      "Buccal"
+      "Distal"
     ],
     "correctAnswer": "Buccal",
     "category": "Dental Terminology",
@@ -1176,10 +1176,10 @@
     "id": 70,
     "question": "Which structure is the passageway that transmits vessels and nerves through the mandible to branches supplying the teeth?",
     "options": [
-      "Mandibular canal",
-      "Maxillary sinus",
       "Incisive papilla",
-      "Pterygopalatine fossa"
+      "Mandibular canal",
+      "Pterygopalatine fossa",
+      "Maxillary sinus"
     ],
     "correctAnswer": "Mandibular canal",
     "category": "Dental Terminology",
@@ -1193,10 +1193,10 @@
     "id": 71,
     "question": "Which intraoral radiograph is especially useful for viewing the crowns of upper and lower posterior teeth and their interproximal contacts on the same image?",
     "options": [
+      "Panoramic",
       "Periapical",
       "Bitewing",
-      "Occlusal",
-      "Panoramic"
+      "Occlusal"
     ],
     "correctAnswer": "Bitewing",
     "category": "Dental Terminology",
@@ -1212,8 +1212,8 @@
     "options": [
       "Bitewing",
       "Occlusal",
-      "Periapical",
-      "Panoramic"
+      "Panoramic",
+      "Periapical"
     ],
     "correctAnswer": "Periapical",
     "category": "Dental Terminology",
@@ -1227,10 +1227,10 @@
     "id": 73,
     "question": "Which extraoral image displays both jaws and the teeth in a broad curved view on a single image?",
     "options": [
-      "Bitewing",
+      "Panoramic",
       "Periapical",
       "Occlusal",
-      "Panoramic"
+      "Bitewing"
     ],
     "correctAnswer": "Panoramic",
     "category": "Dental Terminology",
@@ -1244,10 +1244,10 @@
     "id": 74,
     "question": "A radiographic region appears dark because it allows more X-rays to reach the image receptor. Which term describes this appearance?",
     "options": [
+      "Hyperplastic",
       "Radiolucent",
       "Radiopaque",
-      "Isodense",
-      "Hyperplastic"
+      "Isodense"
     ],
     "correctAnswer": "Radiolucent",
     "category": "Dental Terminology",
@@ -1262,8 +1262,8 @@
     "question": "A dense metallic restoration appears light on a conventional dental radiograph because it attenuates more X-rays. Which term applies?",
     "options": [
       "Radiolucent",
-      "Radiopaque",
       "Radiotransparent",
+      "Radiopaque",
       "Hypodense"
     ],
     "correctAnswer": "Radiopaque",
@@ -1278,10 +1278,10 @@
     "id": 76,
     "question": "Which imaging modality produces three-dimensional data using a cone-shaped X-ray beam and a detector rotating around the patient?",
     "options": [
-      "Bitewing imaging",
       "Panoramic imaging",
-      "Cone-beam computed tomography",
-      "Periapical imaging"
+      "Periapical imaging",
+      "Bitewing imaging",
+      "Cone-beam computed tomography"
     ],
     "correctAnswer": "Cone-beam computed tomography",
     "category": "Dental Terminology",
@@ -1295,10 +1295,10 @@
     "id": 77,
     "question": "What does the ALARA principle emphasize in diagnostic radiography?",
     "options": [
-      "Always use the highest resolution setting",
-      "Avoid all diagnostic imaging",
+      "Keep radiation exposure as low as reasonably achievable",
       "Repeat images until they look ideal",
-      "Keep radiation exposure as low as reasonably achievable"
+      "Always use the highest resolution setting",
+      "Avoid all diagnostic imaging"
     ],
     "correctAnswer": "Keep radiation exposure as low as reasonably achievable",
     "category": "Dental Terminology",
@@ -1312,8 +1312,8 @@
     "id": 78,
     "question": "Which statement about dental radiographs is most accurate?",
     "options": [
-      "They supplement, but do not replace, clinical examination and history",
       "They independently establish every diagnosis",
+      "They supplement, but do not replace, clinical examination and history",
       "They should be taken at identical intervals for every patient",
       "They are unrelated to patient-specific risk"
     ],
@@ -1329,10 +1329,10 @@
     "id": 79,
     "question": "An image is designed to show a broad cross-sectional view of the maxilla or mandible, with the sensor positioned between the occlusal surfaces. Which type is described?",
     "options": [
-      "Bitewing",
-      "Occlusal radiograph",
       "Periapical radiograph",
-      "Cephalometric radiograph"
+      "Cephalometric radiograph",
+      "Occlusal radiograph",
+      "Bitewing"
     ],
     "correctAnswer": "Occlusal radiograph",
     "category": "Dental Terminology",
@@ -1346,10 +1346,10 @@
     "id": 80,
     "question": "A standardized extraoral projection is used to evaluate skeletal and dental relationships and measurements of the head. Which image is described?",
     "options": [
+      "Occlusal",
       "Bitewing",
       "Periapical",
-      "Cephalometric image",
-      "Occlusal"
+      "Cephalometric image"
     ],
     "correctAnswer": "Cephalometric image",
     "category": "Dental Terminology",
@@ -1363,9 +1363,9 @@
     "id": 81,
     "question": "Which material is commonly used to make a negative reproduction of oral structures before a dental cast is produced?",
     "options": [
+      "Impression material",
       "Gypsum",
       "Wax pattern",
-      "Impression material",
       "Polishing compound"
     ],
     "correctAnswer": "Impression material",
@@ -1380,10 +1380,10 @@
     "id": 82,
     "question": "Which material is commonly used to produce dental casts and dies after an impression is made?",
     "options": [
-      "Gypsum product",
-      "Composite resin",
       "Amalgam alloy",
-      "Gutta-percha"
+      "Gypsum product",
+      "Gutta-percha",
+      "Composite resin"
     ],
     "correctAnswer": "Gypsum product",
     "category": "Dental Terminology",
@@ -1397,10 +1397,10 @@
     "id": 83,
     "question": "A dental laboratory creates a wax form representing the intended shape of a restoration before casting or processing. What is this form called?",
     "options": [
+      "Occlusal record",
       "Matrix band",
       "Wax pattern",
-      "Pontic",
-      "Occlusal record"
+      "Pontic"
     ],
     "correctAnswer": "Wax pattern",
     "category": "Dental Terminology",
@@ -1416,8 +1416,8 @@
     "options": [
       "Impression",
       "Bite registration",
-      "Die",
-      "Provisional"
+      "Provisional",
+      "Die"
     ],
     "correctAnswer": "Die",
     "category": "Dental Terminology",
@@ -1431,10 +1431,10 @@
     "id": 85,
     "question": "A removable prosthesis fits poorly against the patient's supporting tissues. Which laboratory or prosthetic process replaces the tissue-side surface with new base material?",
     "options": [
-      "Rebase",
-      "Polishing",
       "Reline",
-      "Obturate"
+      "Polishing",
+      "Obturate",
+      "Rebase"
     ],
     "correctAnswer": "Reline",
     "category": "Dental Terminology",
@@ -1448,10 +1448,10 @@
     "id": 86,
     "question": "A denture is processed again with replacement of its base material while retaining the existing artificial teeth. Which term applies?",
     "options": [
-      "Reline",
+      "Reimplant",
       "Rebase",
-      "Recontour",
-      "Reimplant"
+      "Reline",
+      "Recontour"
     ],
     "correctAnswer": "Rebase",
     "category": "Dental Terminology",
@@ -1482,10 +1482,10 @@
     "id": 88,
     "question": "A digital workflow captures tooth geometry and uses computer software to design a restoration for automated fabrication. Which technology category is described?",
     "options": [
-      "CAD/CAM",
-      "Electromyography",
       "Fluoroscopy",
-      "Spirometry"
+      "Spirometry",
+      "Electromyography",
+      "CAD/CAM"
     ],
     "correctAnswer": "CAD/CAM",
     "category": "Dental Terminology",
@@ -1499,10 +1499,10 @@
     "id": 89,
     "question": "Which term describes a record of the relationship between the maxillary and mandibular teeth when they contact?",
     "options": [
-      "Impression tray",
       "Occlusal registration",
-      "Periodontal chart",
-      "Pulp vitality record"
+      "Pulp vitality record",
+      "Impression tray",
+      "Periodontal chart"
     ],
     "correctAnswer": "Occlusal registration",
     "category": "Dental Terminology",
@@ -1517,8 +1517,8 @@
     "question": "A material is placed in a tray to capture the form of oral tissues and then hardens into a negative reproduction. Which broad material function is being performed?",
     "options": [
       "Restorative cementation",
-      "Radiographic contrast",
       "Impression making",
+      "Radiographic contrast",
       "Pulp testing"
     ],
     "correctAnswer": "Impression making",
@@ -1533,10 +1533,10 @@
     "id": 91,
     "question": "Which description best distinguishes gingivitis from periodontitis?",
     "options": [
-      "Gingivitis involves gingival inflammation without attachment loss; periodontitis includes loss of supporting attachment",
-      "Gingivitis always destroys alveolar bone",
       "Periodontitis affects only enamel",
-      "They are interchangeable terms"
+      "They are interchangeable terms",
+      "Gingivitis involves gingival inflammation without attachment loss; periodontitis includes loss of supporting attachment",
+      "Gingivitis always destroys alveolar bone"
     ],
     "correctAnswer": "Gingivitis involves gingival inflammation without attachment loss; periodontitis includes loss of supporting attachment",
     "category": "Dental Terminology",
@@ -1550,10 +1550,10 @@
     "id": 92,
     "question": "A patient has mineralized deposits attached to the tooth surface that cannot be removed by ordinary brushing. What is the common dental term for this material?",
     "options": [
+      "Cementum",
       "Pellicle",
-      "Calculus",
       "Dentin",
-      "Cementum"
+      "Calculus"
     ],
     "correctAnswer": "Calculus",
     "category": "Dental Terminology",
@@ -1567,9 +1567,9 @@
     "id": 93,
     "question": "Which term describes the soft, structured microbial community that accumulates on teeth and can contribute to caries and periodontal inflammation?",
     "options": [
+      "Dental plaque biofilm",
       "Cementum",
       "Pulp",
-      "Dental plaque biofilm",
       "Alveolar mucosa"
     ],
     "correctAnswer": "Dental plaque biofilm",
@@ -1584,10 +1584,10 @@
     "id": 94,
     "question": "A white, noncavitated enamel lesion develops after repeated acid challenges and mineral loss. Which process best explains the early change?",
     "options": [
-      "Hypercementosis",
       "Ankylosis",
+      "Enamel demineralization",
       "Pulp calcification",
-      "Enamel demineralization"
+      "Hypercementosis"
     ],
     "correctAnswer": "Enamel demineralization",
     "category": "Dental Terminology",
@@ -1601,10 +1601,10 @@
     "id": 95,
     "question": "Which term refers to inflammation of the dental pulp?",
     "options": [
-      "Pulpitis",
+      "Stomatitis",
       "Periodontitis",
-      "Pericoronitis",
-      "Stomatitis"
+      "Pulpitis",
+      "Pericoronitis"
     ],
     "correctAnswer": "Pulpitis",
     "category": "Dental Terminology",
@@ -1619,9 +1619,9 @@
     "question": "A dentist documents inflammation around the crown of a partially erupted tooth. Which term is most specific?",
     "options": [
       "Pulpitis",
-      "Pericoronitis",
       "Glossitis",
-      "Sialadenitis"
+      "Sialadenitis",
+      "Pericoronitis"
     ],
     "correctAnswer": "Pericoronitis",
     "category": "Dental Terminology",
@@ -1635,10 +1635,10 @@
     "id": 97,
     "question": "A patient has reduced salivary secretion and persistent oral dryness. Which term names this condition?",
     "options": [
-      "Dysgeusia",
-      "Dysphagia",
       "Xerostomia",
-      "Halitosis"
+      "Dysphagia",
+      "Halitosis",
+      "Dysgeusia"
     ],
     "correctAnswer": "Xerostomia",
     "category": "Dental Terminology",
@@ -1652,10 +1652,10 @@
     "id": 98,
     "question": "Which term describes the biting surfaces of premolars and molars?",
     "options": [
-      "Incisal",
-      "Lingual",
       "Buccal",
-      "Occlusal"
+      "Occlusal",
+      "Incisal",
+      "Lingual"
     ],
     "correctAnswer": "Occlusal",
     "category": "Dental Terminology",
@@ -1669,9 +1669,9 @@
     "id": 99,
     "question": "A tooth has a narrow groove on the occlusal surface where developmental lobes meet. Which general anatomical term describes a pointed or rounded elevation on a tooth crown?",
     "options": [
-      "Cusp",
       "Sulcus",
       "Fossa",
+      "Cusp",
       "Cingulum"
     ],
     "correctAnswer": "Cusp",
@@ -1686,10 +1686,10 @@
     "id": 100,
     "question": "Which term describes the complete set of teeth present in the dental arches at a given stage of development?",
     "options": [
-      "Occlusion",
-      "Dentition",
       "Periodontium",
-      "Alveolus"
+      "Alveolus",
+      "Occlusion",
+      "Dentition"
     ],
     "correctAnswer": "Dentition",
     "category": "Dental Terminology",
