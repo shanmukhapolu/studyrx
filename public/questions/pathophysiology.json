@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "A tissue sample shows cells with marked variation in size and shape, enlarged nuclei, and disorganized growth. Which term best describes these cellular changes?",
+    "options": [
+      "Metaplasia",
+      "Dysplasia",
+      "Hypertrophy",
+      "Atrophy"
+    ],
+    "correctAnswer": "Dysplasia",
+    "category": "Pathophysiology",
+    "difficulty": "Medium",
+    "explanation": "Dysplasia describes abnormal cellular growth and organization, often including variation in cell size and shape. It can be a precancerous change, although not every case progresses to cancer.",
+    "tag": "Disease Process & Terminology (includes cancer & neoplasms)"
+  },
+  {
+    "id": 2,
+    "question": "A coronary artery becomes occluded, reducing oxygen delivery to a region of the myocardium. The resulting inadequate blood supply is called:",
+    "options": [
+      "Ischemia",
+      "Edema",
+      "Fibrosis",
+      "Embolism"
+    ],
+    "correctAnswer": "Ischemia",
+    "category": "Pathophysiology",
+    "difficulty": "Easy",
+    "explanation": "Ischemia is inadequate blood flow to tissue. In the myocardium, prolonged ischemia can cause irreversible injury and myocardial infarction.",
+    "tag": "Circulatory & Lymphatic"
+  },
+  {
+    "id": 3,
+    "question": "A patient with long-standing hypertension develops thickening of the left ventricular wall. Which cellular adaptation most directly accounts for this change?",
+    "options": [
+      "Hyperplasia",
+      "Metaplasia",
+      "Hypertrophy",
+      "Dysplasia"
+    ],
+    "correctAnswer": "Hypertrophy",
+    "category": "Pathophysiology",
+    "difficulty": "Medium",
+    "explanation": "Hypertrophy is an increase in cell size. Cardiac muscle cells respond to chronic pressure overload primarily by enlarging, which thickens the ventricular wall.",
+    "tag": "Circulatory & Lymphatic"
+  },
+  {
+    "id": 4,
+    "question": "A patient with chronic gastroesophageal reflux develops replacement of the normal distal esophageal squamous epithelium with intestinal-type columnar epithelium. This adaptation is:",
+    "options": [
+      "Necrosis",
+      "Metaplasia",
+      "Apoptosis",
+      "Anaplasia"
+    ],
+    "correctAnswer": "Metaplasia",
+    "category": "Pathophysiology",
+    "difficulty": "Hard",
+    "explanation": "Barrett esophagus is an example of metaplasia, in which one mature epithelial cell type is replaced by another better able to tolerate the chronic environment. It is associated with an increased risk of esophageal adenocarcinoma.",
+    "tag": "Digestive"
+  },
+  {
+    "id": 5,
+    "question": "A patient with emphysema has destruction of alveolar walls and reduced elastic recoil. Which functional consequence is most directly expected?",
+    "options": [
+      "Reduced expiratory airflow",
+      "Increased diffusion surface",
+      "Increased lung compliance only",
+      "Reduced residual lung volume"
+    ],
+    "correctAnswer": "Reduced expiratory airflow",
+    "category": "Pathophysiology",
+    "difficulty": "Medium",
+    "explanation": "Loss of alveolar walls reduces elastic recoil and promotes small-airway collapse during expiration, causing airflow limitation and air trapping.",
+    "tag": "Respiratory"
+  },
+  {
+    "id": 6,
+    "question": "A person with untreated type 1 diabetes develops hyperglycemia because pancreatic beta cells are destroyed. Which hormone is deficient?",
+    "options": [
+      "Glucagon",
+      "Cortisol",
+      "Insulin",
+      "Aldosterone"
+    ],
+    "correctAnswer": "Insulin",
+    "category": "Pathophysiology",
+    "difficulty": "Easy",
+    "explanation": "Pancreatic beta cells produce insulin. Their autoimmune destruction causes an absolute insulin deficiency, impairing glucose uptake and regulation.",
+    "tag": "Endocrine"
+  },
+  {
+    "id": 7,
+    "question": "A patient experiences weakness and muscle wasting after prolonged immobilization of a limb. Which cellular adaptation best explains the reduced muscle size?",
+    "options": [
+      "Atrophy",
+      "Hyperplasia",
+      "Hypertrophy",
+      "Dysplasia"
+    ],
+    "correctAnswer": "Atrophy",
+    "category": "Pathophysiology",
+    "difficulty": "Easy",
+    "explanation": "Atrophy is a decrease in cell size and tissue mass. Reduced mechanical use, such as prolonged immobilization, can cause skeletal muscle fibers to shrink.",
+    "tag": "Musculoskeletal"
+  },
+  {
+    "id": 8,
+    "question": "A patient has progressive loss of dopamine-producing neurons in the substantia nigra. Which condition is most closely associated with this pathologic change?",
+    "options": [
+      "Multiple sclerosis",
+      "Parkinson disease",
+      "Myasthenia gravis",
+      "Huntington disease"
+    ],
+    "correctAnswer": "Parkinson disease",
+    "category": "Pathophysiology",
+    "difficulty": "Medium",
+    "explanation": "Parkinson disease is associated with degeneration of dopaminergic neurons in the substantia nigra pars compacta, reducing dopamine signaling in basal ganglia circuits.",
+    "tag": "Nervous & Senses"
+  },
+  {
+    "id": 9,
+    "question": "A patient has recurrent urinary tract obstruction that causes dilation of the renal pelvis and calyces. This finding is called:",
+    "options": [
+      "Glomerulonephritis",
+      "Nephrotic syndrome",
+      "Hydronephrosis",
+      "Cystitis"
+    ],
+    "correctAnswer": "Hydronephrosis",
+    "category": "Pathophysiology",
+    "difficulty": "Medium",
+    "explanation": "Hydronephrosis is dilation of the renal collecting system caused by impaired urine drainage. Persistent obstruction can damage renal tissue and reduce kidney function.",
+    "tag": "Urinary"
+  },
+  {
+    "id": 10,
+    "question": "A pregnant patient develops hypertension after 20 weeks of gestation together with proteinuria. Which pregnancy-related disorder is most consistent with these findings?",
+    "options": [
+      "Placenta previa",
+      "Gestational diabetes",
+      "Ectopic pregnancy",
+      "Preeclampsia"
+    ],
+    "correctAnswer": "Preeclampsia",
+    "category": "Pathophysiology",
+    "difficulty": "Hard",
+    "explanation": "Preeclampsia is a pregnancy-specific hypertensive disorder that develops after 20 weeks and may involve proteinuria or other evidence of maternal organ dysfunction.",
+    "tag": "Reproductive"
+  },
+  {
+    "id": 11,
+    "question": "A patient has a persistent low mood, reduced interest in usual activities, and impaired daily functioning for several weeks. Which broad diagnostic category is most relevant for further evaluation?",
+    "options": [
+      "Depressive disorders",
+      "Neurocognitive disorders",
+      "Somatic symptom disorders",
+      "Sleep-wake disorders"
+    ],
+    "correctAnswer": "Depressive disorders",
+    "category": "Pathophysiology",
+    "difficulty": "Easy",
+    "explanation": "A sustained combination of depressed mood or loss of interest with functional impairment warrants assessment for a depressive disorder. Diagnosis requires a full clinical evaluation, not one symptom alone.",
+    "tag": "Mental Disorders"
+  },
+  {
+    "id": 12,
+    "question": "A skin biopsy shows a localized area of tissue death caused by prolonged loss of blood supply. Which term describes this process?",
+    "options": [
+      "Edema",
+      "Necrosis",
+      "Fibrosis",
+      "Hyperplasia"
+    ],
+    "correctAnswer": "Necrosis",
+    "category": "Pathophysiology",
+    "difficulty": "Medium",
+    "explanation": "Necrosis is uncontrolled cell death associated with loss of membrane integrity and inflammation. Prolonged ischemia can cause necrosis in skin and other tissues.",
+    "tag": "Integumentary"
+  }
+]
