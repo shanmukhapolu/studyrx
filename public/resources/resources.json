@@ -49,45 +49,10 @@
     "link": "https://hosa.org/wp-content/uploads/2026/08/Patho-26-27-FINAL-1.pdf"
   },
   {
-    "id": "dental-science-2026-27-guidelines",
-    "eventId": "dental-science",
-    "title": "HOSA Dental Science Guidelines (2026–2027)",
-    "description": "Official event guidelines, written test plan, and skills information.",
-    "link": "https://hosa.org/wp-content/uploads/2026/10/DS-26-27-Update.pdf"
-  },
-  {
-    "id": "clinical-laboratory-science-2026-27-guidelines",
-    "eventId": "clinical-laboratory-science",
-    "title": "HOSA Clinical Laboratory Science Guidelines (2026–2027)",
-    "description": "Official event guidelines and written test plan.",
-    "link": "https://hosa.org/wp-content/uploads/2026/08/CLS_MLS-26-27-FINAL-2-1.pdf"
-  },
-  {
-    "id": "behavioral-health-2026-27-guidelines",
-    "eventId": "behavioral-health",
-    "title": "HOSA Behavioral Health Guidelines (2026–2027)",
-    "description": "Official event guidelines and written test plan.",
-    "link": "https://hosa.org/wp-content/uploads/2026/08/BH-26-27.pdf"
-  },
-  {
-    "id": "human-growth-development-2026-27-guidelines",
-    "eventId": "human-growth-and-development",
-    "title": "HOSA Human Growth & Development Guidelines (2026–2027)",
-    "description": "Official event guidelines and written test plan.",
-    "link": "https://hosa.org/wp-content/uploads/2026/08/HGD-26-27.pdf"
-  },
-  {
-    "id": "forensic-science-2026-27-guidelines",
-    "eventId": "forensic-science",
-    "title": "HOSA Forensic Science Guidelines (2026–2027)",
-    "description": "Official event guidelines and written test plan.",
-    "link": "https://hosa.org/wp-content/uploads/2026/08/Forensic-Science-26-27.pdf"
-  },
-  {
-    "id": "math-for-health-professionals-2026-27-guidelines",
-    "eventId": "math-for-health-professionals",
-    "title": "HOSA NGL/Cengage ATC Guidelines (2026–2027)",
-    "description": "Official test plan, including Math for Health Professionals.",
-    "link": "https://hosa.org/wp-content/uploads/2026/11/ATC-NGL-Cengage-Tests-FINAL-11.5.pdf"
+    "id": "dental-terminology-2026-27-guidelines",
+    "eventId": "dental-terminology",
+    "title": "HOSA Dental Terminology Guidelines (2026–2027)",
+    "description": "Official HOSA guidelines and written test plan.",
+    "link": "https://hosa.org/wp-content/uploads/2026/08/DT-26-27-.pdf"
   }
 ]
