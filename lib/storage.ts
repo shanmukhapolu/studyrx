@@ -7,7 +7,7 @@ export interface Question {
   question: string;
   options: string[];
   correctAnswer: string;
-  category: "Cell Biology & Genetics" | "Human Physiology" | "Human Disease";
+  category: string;
   difficulty: "Easy" | "Medium" | "Hard";
   explanation: string;
   tag?: string;
