@@ -3,10 +3,10 @@
     "id": 1,
     "question": "Which principle states that whenever two objects come into contact, each may transfer material to the other?",
     "options": [
+      "Mendel's law of independent assortment",
       "Locard's exchange principle",
-      "Mendel's law of segregation",
-      "Hickam's dictum",
-      "The precautionary principle"
+      "Hickam's diagnostic principle",
+      "Precautionary principle in public policy"
     ],
     "correctAnswer": "Locard's exchange principle",
     "category": "Forensic Science",
@@ -18,12 +18,12 @@
     "id": 2,
     "question": "Why is a documented chain of custody important when physical evidence is collected?",
     "options": [
-      "It records possession and handling of the evidence",
-      "It establishes the suspect's motive",
+      "It establishes a possible suspect's motive",
       "It determines the court's final verdict",
-      "It replaces laboratory quality controls"
+      "It replaces laboratory quality-control procedures",
+      "It documents evidence handling"
     ],
-    "correctAnswer": "It records possession and handling of the evidence",
+    "correctAnswer": "It documents evidence handling",
     "category": "Forensic Science",
     "difficulty": "Easy",
     "explanation": "A chain-of-custody record documents who collected, transferred, stored, and examined evidence. It helps establish that the item presented for analysis is the same item originally collected.",
@@ -33,8 +33,8 @@
     "id": 3,
     "question": "Which bone is most commonly used in forensic anthropology to estimate biological sex in adult skeletal remains, when preservation permits?",
     "options": [
-      "Humerus",
       "Pelvis",
+      "Humerus",
       "Patella",
       "Radius"
     ],
@@ -48,9 +48,9 @@
     "id": 4,
     "question": "Which insect group is commonly among the first to colonize exposed remains and is therefore studied in forensic entomology?",
     "options": [
-      "Blow flies",
       "Dragonflies",
       "Butterflies",
+      "Blow flies",
       "Mayflies"
     ],
     "correctAnswer": "Blow flies",
@@ -63,10 +63,10 @@
     "id": 5,
     "question": "Which laboratory technique separates DNA fragments primarily according to size as they move through a gel under an electric field?",
     "options": [
-      "Chromatography",
+      "Liquid-column chromatography",
       "Gel electrophoresis",
-      "Centrifugation",
-      "Spectrophotometry"
+      "Differential centrifugation",
+      "UV-visible spectrophotometry"
     ],
     "correctAnswer": "Gel electrophoresis",
     "category": "Forensic Science",
@@ -78,12 +78,12 @@
     "id": 6,
     "question": "In a standard short tandem repeat (STR) analysis, what feature is compared among DNA samples?",
     "options": [
-      "The number of repeated sequence units at selected loci",
-      "The total mass of each chromosome",
-      "The color of stained nuclei",
-      "The order of all amino acids in proteins"
+      "The total molecular mass of each chromosome",
+      "The staining color of cell nuclei",
+      "The complete amino-acid sequence of proteins",
+      "Repeat counts at selected STR loci"
     ],
-    "correctAnswer": "The number of repeated sequence units at selected loci",
+    "correctAnswer": "Repeat counts at selected STR loci",
     "category": "Forensic Science",
     "difficulty": "Medium",
     "explanation": "STR profiling examines variation in the number of short repeated DNA sequence units at multiple loci. The combined pattern can help distinguish individuals, subject to statistical interpretation and appropriate controls.",
@@ -108,9 +108,9 @@
     "id": 8,
     "question": "A forensic laboratory uses a known reference sample alongside an unknown sample to help interpret an analytical result. The known sample is best described as a:",
     "options": [
-      "Reference standard",
       "Questioned specimen",
       "Crime-scene reconstruction",
+      "Reference standard",
       "Class characteristic"
     ],
     "correctAnswer": "Reference standard",
@@ -123,12 +123,12 @@
     "id": 9,
     "question": "Which statement best describes the role of forensic science in an investigation?",
     "options": [
-      "It evaluates physical evidence using scientific methods",
-      "It determines guilt independently of the court",
-      "It replaces witness interviews in every case",
-      "It guarantees a unique answer from every trace"
+      "It independently establishes legal guilt",
+      "It scientifically analyzes physical evidence",
+      "It replaces witness testimony in every case",
+      "It guarantees a unique result from every trace"
     ],
-    "correctAnswer": "It evaluates physical evidence using scientific methods",
+    "correctAnswer": "It scientifically analyzes physical evidence",
     "category": "Forensic Science",
     "difficulty": "Hard",
     "explanation": "Forensic science applies validated scientific methods to analyze evidence and communicate findings, limitations, and uncertainty. Determinations of legal responsibility remain matters for the justice system.",
