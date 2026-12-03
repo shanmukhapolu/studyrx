@@ -937,6 +937,14 @@ function PracticeContent({ eventId }: { eventId: string }) {
                       </a>
                     </p>
                   )}
+                  {currentQuestion.sourceUrl && (
+                    <p className="mt-3 text-xs text-muted-foreground">
+                      Source:{" "}
+                      <a href={currentQuestion.sourceUrl} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-foreground">
+                        {currentQuestion.sourceTitle || "Reference"}
+                      </a>
+                    </p>
+                  )}
                 </div>
 
                 <Button onClick={handleNextQuestion} className="w-full h-12 text-base font-semibold" size="lg">
