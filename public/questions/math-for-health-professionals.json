@@ -4,8 +4,8 @@
     "question": "A patient weighs 154 pounds. Using 1 kilogram = 2.2 pounds, what is the approximate mass in kilograms?",
     "options": [
       "60 kg",
-      "65 kg",
       "70 kg",
+      "65 kg",
       "75 kg"
     ],
     "correctAnswer": "70 kg",
@@ -19,9 +19,9 @@
     "question": "A clinic schedules 18 appointments over 6 hours. What is the average number of appointments scheduled per hour?",
     "options": [
       "2",
-      "3",
       "4",
-      "6"
+      "6",
+      "3"
     ],
     "correctAnswer": "3",
     "category": "Math For Health Professionals",
@@ -33,9 +33,9 @@
     "id": 3,
     "question": "A record shows an oral temperature of 38.6 °C. Which Fahrenheit temperature is closest? Use F = (9/5 × C) + 32.",
     "options": [
+      "101.5 °F",
       "99.5 °F",
       "100.4 °F",
-      "101.5 °F",
       "102.8 °F"
     ],
     "correctAnswer": "101.5 °F",
@@ -50,8 +50,8 @@
     "options": [
       "0.75 L/hr",
       "1.0 L/hr",
-      "1.25 L/hr",
-      "1.5 L/hr"
+      "1.5 L/hr",
+      "1.25 L/hr"
     ],
     "correctAnswer": "1.5 L/hr",
     "category": "Math For Health Professionals",
@@ -64,8 +64,8 @@
     "question": "Which Roman numeral represents 49?",
     "options": [
       "XXXXIX",
-      "IL",
       "XLIX",
+      "IL",
       "LIV"
     ],
     "correctAnswer": "XLIX",
@@ -79,9 +79,9 @@
     "question": "A patient's height is recorded as 1.68 meters. What is this height in centimeters?",
     "options": [
       "16.8 cm",
-      "168 cm",
       "1,680 cm",
-      "0.168 cm"
+      "0.168 cm",
+      "168 cm"
     ],
     "correctAnswer": "168 cm",
     "category": "Math For Health Professionals",
@@ -93,9 +93,9 @@
     "id": 7,
     "question": "A clinic's monthly visits increase from 800 to 920. What is the percentage increase?",
     "options": [
+      "15%",
       "10%",
       "12%",
-      "15%",
       "20%"
     ],
     "correctAnswer": "15%",
@@ -109,8 +109,8 @@
     "question": "Which medical term describes an abnormally low concentration of glucose in the blood?",
     "options": [
       "Hyperglycemia",
-      "Hypoglycemia",
       "Hyperlipidemia",
+      "Hypoglycemia",
       "Hypoxemia"
     ],
     "correctAnswer": "Hypoglycemia",
