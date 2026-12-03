@@ -46,17 +46,17 @@
   },
   {
     "id": 4,
-    "question": "A hospital unit reports 36 liters of fluid output over 24 hours. What is the average output per hour?",
+    "question": "A patient's recorded fluid output totals 1,800 mL over 24 hours. What is the average output per hour?",
     "options": [
-      "0.75 L/hr",
-      "1.0 L/hr",
-      "1.5 L/hr",
-      "1.25 L/hr"
+      "60 mL/hr",
+      "65 mL/hr",
+      "75 mL/hr",
+      "70 mL/hr"
     ],
-    "correctAnswer": "1.5 L/hr",
+    "correctAnswer": "75 mL/hr",
     "category": "Math For Health Professionals",
     "difficulty": "Easy",
-    "explanation": "Average hourly output is total output divided by elapsed time: 36 L ÷ 24 hr = 1.5 L/hr.",
+    "explanation": "Convert the total to a rate by dividing by elapsed time: 1,800 mL ÷ 24 hr = 75 mL/hr.",
     "tag": "Understand how to measure input and output"
   },
   {
@@ -118,5 +118,35 @@
     "difficulty": "Easy",
     "explanation": "Hypoglycemia means a lower-than-normal blood glucose concentration. Hyperglycemia refers to elevated blood glucose.",
     "tag": "Understand basic medical terminology"
+  },
+  {
+    "id": 9,
+    "question": "A clinic averaged 840 visits per month over four months. The first three months totaled 2,430 visits. How many visits occurred in the fourth month?",
+    "options": [
+      "870 visits",
+      "930 visits",
+      "900 visits",
+      "960 visits"
+    ],
+    "correctAnswer": "930 visits",
+    "category": "Math For Health Professionals",
+    "difficulty": "Hard",
+    "explanation": "The four-month total is 840 × 4 = 3,360 visits. Subtract the first three months: 3,360 − 2,430 = 930 visits.",
+    "tag": "Understand basic mathematical concepts and conversions"
+  },
+  {
+    "id": 10,
+    "question": "A clinic distributes 96 health-education packets equally among 12 groups. Each group gives three-fourths of its packets to participants. How many packets does each group distribute?",
+    "options": [
+      "4 packets",
+      "8 packets",
+      "9 packets",
+      "6 packets"
+    ],
+    "correctAnswer": "6 packets",
+    "category": "Math For Health Professionals",
+    "difficulty": "Hard",
+    "explanation": "Each group receives 96 ÷ 12 = 8 packets. Three-fourths of 8 is 6, so each group distributes 6 packets.",
+    "tag": "Understand basic mathematical concepts and conversions"
   }
 ]
