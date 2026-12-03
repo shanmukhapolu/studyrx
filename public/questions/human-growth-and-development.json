@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "question": "Which influence is an example of a government-level factor that can shape child development?",
+    "options": [
+      "Availability of publicly funded early-childhood programs",
+      "A child's preferred bedtime story",
+      "An individual's eye color",
+      "A sibling's favorite sport"
+    ],
+    "correctAnswer": "Availability of publicly funded early-childhood programs",
+    "category": "Human Growth & Development",
+    "difficulty": "Easy",
+    "explanation": "Public policy can affect access to early-childhood education, nutrition programs, healthcare, and other resources that influence development.",
+    "tag": "Government, Cultural, and Family Influences"
+  },
+  {
+    "id": 2,
+    "question": "According to Erikson, the central psychosocial task of adolescence is resolving which conflict?",
+    "options": [
+      "Trust versus mistrust",
+      "Identity versus role confusion",
+      "Generativity versus stagnation",
+      "Integrity versus despair"
+    ],
+    "correctAnswer": "Identity versus role confusion",
+    "category": "Human Growth & Development",
+    "difficulty": "Easy",
+    "explanation": "Erikson described adolescence as a period focused on identity formation. Young people explore values, roles, and goals while developing a more coherent sense of self.",
+    "tag": "Theories of Development"
+  },
+  {
+    "id": 3,
+    "question": "Which structure provides nutrients and oxygen to the developing fetus while allowing exchange with maternal blood without normally mixing the two blood supplies directly?",
+    "options": [
+      "Amniotic sac",
+      "Placenta",
+      "Umbilical cord alone",
+      "Yolk sac"
+    ],
+    "correctAnswer": "Placenta",
+    "category": "Human Growth & Development",
+    "difficulty": "Medium",
+    "explanation": "The placenta is the major exchange organ between maternal and fetal circulations. Oxygen, nutrients, and waste products cross the placental barrier, while maternal and fetal blood normally remain in separate circulatory systems.",
+    "tag": "Prenatal and Infancy"
+  },
+  {
+    "id": 4,
+    "question": "A toddler repeatedly uses the same word to refer to several different objects that share a feature. This language pattern is known as:",
+    "options": [
+      "Overextension",
+      "Telegraphic speech",
+      "Private speech",
+      "Underextension"
+    ],
+    "correctAnswer": "Overextension",
+    "category": "Human Growth & Development",
+    "difficulty": "Medium",
+    "explanation": "Overextension occurs when a young child applies a word too broadly, such as using one animal name for several different animals.",
+    "tag": "Prenatal and Infancy"
+  },
+  {
+    "id": 5,
+    "question": "Which developmental change is commonly associated with puberty?",
+    "options": [
+      "Increased activity of the hypothalamic-pituitary-gonadal axis",
+      "Permanent closure of all growth plates at onset",
+      "Loss of secondary sexual characteristics",
+      "Complete cessation of brain development"
+    ],
+    "correctAnswer": "Increased activity of the hypothalamic-pituitary-gonadal axis",
+    "category": "Human Growth & Development",
+    "difficulty": "Medium",
+    "explanation": "Puberty involves activation of the hypothalamic-pituitary-gonadal axis, increasing sex hormone production and contributing to reproductive maturation and secondary sexual characteristics.",
+    "tag": "Childhood and Adolescence"
+  },
+  {
+    "id": 6,
+    "question": "In Piaget's theory, the ability to reason abstractly and consider hypothetical possibilities is characteristic of which stage?",
+    "options": [
+      "Sensorimotor",
+      "Preoperational",
+      "Concrete operational",
+      "Formal operational"
+    ],
+    "correctAnswer": "Formal operational",
+    "category": "Human Growth & Development",
+    "difficulty": "Easy",
+    "explanation": "Piaget's formal operational stage involves abstract reasoning, hypothetical-deductive thinking, and consideration of possibilities beyond directly observable situations.",
+    "tag": "Theories of Development"
+  },
+  {
+    "id": 7,
+    "question": "Which term describes the gradual decline in maximum cardiac output that can occur with normal aging?",
+    "options": [
+      "Sarcopenia",
+      "Presbyopia",
+      "Reduced cardiovascular reserve",
+      "Osteogenesis"
+    ],
+    "correctAnswer": "Reduced cardiovascular reserve",
+    "category": "Human Growth & Development",
+    "difficulty": "Hard",
+    "explanation": "Aging can be associated with reduced cardiovascular reserve, meaning the heart and vascular system may have less capacity to respond to increased physiological demands. The degree varies among individuals.",
+    "tag": "Adulthood"
+  },
+  {
+    "id": 8,
+    "question": "Which change is commonly associated with normal aging of the eye?",
+    "options": [
+      "Increased lens flexibility",
+      "Reduced accommodation",
+      "Increased tear production in all adults",
+      "Improved low-light adaptation"
+    ],
+    "correctAnswer": "Reduced accommodation",
+    "category": "Human Growth & Development",
+    "difficulty": "Easy",
+    "explanation": "Presbyopia results from age-related changes that reduce the lens's ability to change shape, making near focusing more difficult.",
+    "tag": "Geriatrics, End of Life, and Grief"
+  },
+  {
+    "id": 9,
+    "question": "A family uses a cultural tradition to guide caregiving roles across generations. This is an example of culture influencing development primarily through:",
+    "options": [
+      "Socialization and family expectations",
+      "Chromosomal nondisjunction",
+      "Neural tube closure",
+      "Reflex maturation"
+    ],
+    "correctAnswer": "Socialization and family expectations",
+    "category": "Human Growth & Development",
+    "difficulty": "Medium",
+    "explanation": "Culture shapes values, expectations, caregiving practices, and social roles. These influences interact with individual and environmental factors throughout development.",
+    "tag": "Government, Cultural, and Family Influences"
+  },
+  {
+    "id": 10,
+    "question": "Which term refers to the emotional response to the loss of a loved one?",
+    "options": [
+      "Grief",
+      "Attachment",
+      "Assimilation",
+      "Habituation"
+    ],
+    "correctAnswer": "Grief",
+    "category": "Human Growth & Development",
+    "difficulty": "Easy",
+    "explanation": "Grief is the emotional, cognitive, social, and sometimes physical response to loss. Its expression and course vary widely across individuals and cultures.",
+    "tag": "Geriatrics, End of Life, and Grief"
+  }
+]
