@@ -11,6 +11,8 @@ export interface Question {
   difficulty: "Easy" | "Medium" | "Hard";
   explanation: string;
   tag?: string;
+  sourceTitle?: string;
+  sourceUrl?: string;
 }
 
 export type SessionType = "practice" | "timed";
