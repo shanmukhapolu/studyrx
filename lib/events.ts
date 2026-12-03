@@ -65,6 +65,62 @@ export const HOSA_EVENTS: HosaEvent[] = [
     icon: Calculator,
     questionBankFile: "/questions/medical-math.json",
     published: false,
+  },
+  {
+    id: "pathophysiology",
+    name: "Pathophysiology",
+    description: "Assess knowledge of disease processes, cellular changes, and the pathophysiology of disorders affecting major body systems.",
+    icon: Stethoscope,
+    questionBankFile: "/questions/pathophysiology.json",
+    published: true,
+  },
+  {
+    id: "dental-science",
+    name: "Dental Science",
+    description: "Assess knowledge of dental anatomy, oral pathology, tooth morphology, infection control, dental instruments, radiology, and emergencies.",
+    icon: Smile,
+    questionBankFile: "/questions/dental-science.json",
+    published: true,
+  },
+  {
+    id: "clinical-laboratory-science",
+    name: "Clinical Laboratory Science",
+    description: "Assess knowledge of clinical laboratory professions, laboratory safety, hematology, immunology, urinalysis, clinical chemistry, microbiology, and parasitology.",
+    icon: Library,
+    questionBankFile: "/questions/clinical-laboratory-science.json",
+    published: true,
+  },
+  {
+    id: "behavioral-health",
+    name: "Behavioral Health",
+    description: "Assess knowledge of psychology, behavioral health conditions, prevention, recovery, wellness, and the systems supporting behavioral healthcare.",
+    icon: Heart,
+    questionBankFile: "/questions/behavioral-health.json",
+    published: true,
+  },
+  {
+    id: "human-growth-and-development",
+    name: "Human Growth & Development",
+    description: "Assess knowledge of human development across the lifespan, including prenatal development, childhood, adolescence, adulthood, aging, and social influences.",
+    icon: Apple,
+    questionBankFile: "/questions/human-growth-and-development.json",
+    published: true,
+  },
+  {
+    id: "forensic-science",
+    name: "Forensic Science",
+    description: "Assess knowledge of forensic science principles, evidence handling, forensic anthropology, entomology, DNA analysis, and forensic psychology.",
+    icon: Library,
+    questionBankFile: "/questions/forensic-science.json",
+    published: true,
+  },
+  {
+    id: "math-for-health-professionals",
+    name: "Math For Health Professionals",
+    description: "Assess mathematical concepts used in healthcare, including conversions, measurement, percentages, ratios, and medical terminology.",
+    icon: Calculator,
+    questionBankFile: "/questions/math-for-health-professionals.json",
+    published: true,
   }/*,
   {
     id: "nutrition",
@@ -86,13 +142,6 @@ export const HOSA_EVENTS: HosaEvent[] = [
     description: "Assess knowledge of dental anatomy, procedures, diseases, and terminology used in oral health care",
     icon: Smile,
     questionBankFile: "/questions/dental-terminology.json"
-  },
-  {
-    id: "behavioral-health",
-    name: "Behavioral Health",
-    description: "Assess knowledge of mental health disorders, psychological concepts, and therapeutic approaches used in behavioral health care",
-    icon: Heart,
-    questionBankFile: "/questions/behavioral-health.json"
   }*/
 ];
 
