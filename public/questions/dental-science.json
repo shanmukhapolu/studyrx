@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "Which dental professional is specifically trained to diagnose and surgically treat diseases of the supporting structures of the teeth?",
+    "options": [
+      "Endodontist",
+      "Orthodontist",
+      "Periodontist",
+      "Prosthodontist"
+    ],
+    "correctAnswer": "Periodontist",
+    "category": "Dental Science",
+    "difficulty": "Easy",
+    "explanation": "A periodontist specializes in the prevention, diagnosis, and treatment of diseases affecting the gingiva, periodontal ligament, cementum, and alveolar bone.",
+    "tag": "The Dental Team, Dental Specialties, and History"
+  },
+  {
+    "id": 2,
+    "question": "Which structure forms the primary hard outer covering of the anatomical crown of a tooth?",
+    "options": [
+      "Cementum",
+      "Enamel",
+      "Dentin",
+      "Pulp"
+    ],
+    "correctAnswer": "Enamel",
+    "category": "Dental Science",
+    "difficulty": "Easy",
+    "explanation": "Enamel covers the anatomical crown. It is the highly mineralized outer layer of the tooth and protects the underlying dentin.",
+    "tag": "DENTAL Anatomy and Physiology"
+  },
+  {
+    "id": 3,
+    "question": "A patient has a localized area of demineralization in enamel without cavitation. Which process is most directly responsible for the mineral loss?",
+    "options": [
+      "Acid production by plaque bacteria",
+      "Excessive salivary buffering",
+      "Increased enamel maturation",
+      "Deposition of secondary dentin"
+    ],
+    "correctAnswer": "Acid production by plaque bacteria",
+    "category": "Dental Science",
+    "difficulty": "Medium",
+    "explanation": "Bacteria in dental biofilm metabolize fermentable carbohydrates and produce acids. Repeated low-pH episodes can dissolve minerals from enamel, initiating caries.",
+    "tag": "Dental Pathology"
+  },
+  {
+    "id": 4,
+    "question": "Which permanent tooth normally has the greatest number of roots?",
+    "options": [
+      "Mandibular central incisor",
+      "Maxillary canine",
+      "Mandibular first premolar",
+      "Maxillary first molar"
+    ],
+    "correctAnswer": "Maxillary first molar",
+    "category": "Dental Science",
+    "difficulty": "Medium",
+    "explanation": "The maxillary first molar typically has three roots: mesiobuccal, distobuccal, and palatal. Root number can vary, but three roots are the usual pattern.",
+    "tag": "Tooth Morphology"
+  },
+  {
+    "id": 5,
+    "question": "Which term describes the process that destroys all forms of microbial life, including bacterial spores?",
+    "options": [
+      "Disinfection",
+      "Antisepsis",
+      "Sterilization",
+      "Sanitation"
+    ],
+    "correctAnswer": "Sterilization",
+    "category": "Dental Science",
+    "difficulty": "Easy",
+    "explanation": "Sterilization is the validated process that eliminates all forms of microbial life, including highly resistant bacterial spores. Disinfection does not necessarily destroy spores.",
+    "tag": "Infection Control / Occupational Health and Safety"
+  },
+  {
+    "id": 6,
+    "question": "Which instrument is designed to detect irregularities on tooth surfaces, including calculus deposits and carious lesions?",
+    "options": [
+      "Explorer",
+      "Amalgam carrier",
+      "Burnisher",
+      "Matrix retainer"
+    ],
+    "correctAnswer": "Explorer",
+    "category": "Dental Science",
+    "difficulty": "Easy",
+    "explanation": "A dental explorer has a fine working end used during examination to assess tooth surfaces for irregularities. It is distinct from instruments used to place or shape restorative materials.",
+    "tag": "Chairside Assisting/Instruments (Including Restorative and Laboratory Materials)"
+  },
+  {
+    "id": 7,
+    "question": "On a dental radiograph, which structure normally appears more radiopaque than the surrounding soft tissues?",
+    "options": [
+      "Pulp chamber",
+      "Periodontal ligament space",
+      "Enamel",
+      "Air space"
+    ],
+    "correctAnswer": "Enamel",
+    "category": "Dental Science",
+    "difficulty": "Medium",
+    "explanation": "Enamel is highly mineralized and attenuates more X-rays than soft tissue, so it appears radiopaque (lighter) on a dental radiograph.",
+    "tag": "Radiology"
+  },
+  {
+    "id": 8,
+    "question": "A patient becomes pale and briefly loses consciousness during a dental appointment. Which event is most consistent with a transient reduction in cerebral perfusion triggered by stress?",
+    "options": [
+      "Syncope",
+      "Anaphylaxis",
+      "Hyperglycemia",
+      "Asthma exacerbation"
+    ],
+    "correctAnswer": "Syncope",
+    "category": "Dental Science",
+    "difficulty": "Medium",
+    "explanation": "Vasovagal syncope can occur in response to anxiety, pain, or other triggers and causes transient cerebral hypoperfusion. It is a common cause of brief loss of consciousness in clinical settings.",
+    "tag": "Medical Emergencies in the Dental Office"
+  },
+  {
+    "id": 9,
+    "question": "Which tooth surface faces toward the midline of the dental arch?",
+    "options": [
+      "Distal",
+      "Mesial",
+      "Buccal",
+      "Lingual"
+    ],
+    "correctAnswer": "Mesial",
+    "category": "Dental Science",
+    "difficulty": "Easy",
+    "explanation": "The mesial surface is oriented toward the midline of the dental arch. The distal surface faces away from the midline.",
+    "tag": "Tooth Morphology"
+  },
+  {
+    "id": 10,
+    "question": "Which member of the dental team is legally responsible for diagnosing oral disease and developing the patient's comprehensive treatment plan?",
+    "options": [
+      "Dental assistant",
+      "Dental hygienist",
+      "Dental laboratory technician",
+      "Dentist"
+    ],
+    "correctAnswer": "Dentist",
+    "category": "Dental Science",
+    "difficulty": "Easy",
+    "explanation": "The dentist evaluates the patient's oral condition, establishes diagnoses, and determines the treatment plan. Other team members provide care within their education, licensure, and delegated scope.",
+    "tag": "The Dental Team, Dental Specialties, and History"
+  },
+  {
+    "id": 11,
+    "question": "Why are protective barriers and appropriate personal protective equipment used during dental procedures?",
+    "options": [
+      "To reduce exposure to potentially infectious material",
+      "To eliminate the need for hand hygiene",
+      "To make instruments sterile after use",
+      "To replace environmental cleaning"
+    ],
+    "correctAnswer": "To reduce exposure to potentially infectious material",
+    "category": "Dental Science",
+    "difficulty": "Medium",
+    "explanation": "PPE and barriers reduce occupational exposure to blood, saliva, and other potentially infectious materials. They complement, rather than replace, hand hygiene, instrument processing, and environmental cleaning.",
+    "tag": "Infection Control / Occupational Health and Safety"
+  },
+  {
+    "id": 12,
+    "question": "A restoration is being placed in a prepared cavity. Which material is commonly used as a temporary restorative material because it can be placed and removed relatively easily?",
+    "options": [
+      "Zinc oxide-eugenol cement",
+      "Dental porcelain",
+      "Cast gold alloy",
+      "Cobalt-chromium framework"
+    ],
+    "correctAnswer": "Zinc oxide-eugenol cement",
+    "category": "Dental Science",
+    "difficulty": "Hard",
+    "explanation": "Zinc oxide-eugenol materials have historically been used in temporary restorations and provisional applications. Definitive material selection depends on the clinical indication and current product guidance.",
+    "tag": "Chairside Assisting/Instruments (Including Restorative and Laboratory Materials)"
+  }
+]
