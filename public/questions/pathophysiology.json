@@ -1577,8 +1577,8 @@
     "difficulty": "Medium",
     "explanation": "Major depressive disorder involves episodes of depressed mood or loss of interest with associated symptoms and clinically significant impairment. Diagnosis requires a full clinical assessment.",
     "tag": "Mental Disorders",
-    "sourceTitle": "NCBI Bookshelf — Bipolar Disorder",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK558998/"
+    "sourceTitle": "NCBI Bookshelf — Major Depressive Disorder",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK559078/"
   },
   {
     "id": 94,
@@ -1595,7 +1595,7 @@
     "explanation": "Bipolar disorders are characterized by episodes of mania or hypomania and often depressive episodes. The course and episode criteria distinguish bipolar subtypes.",
     "tag": "Mental Disorders",
     "sourceTitle": "NCBI Bookshelf — Bipolar Disorder",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK558998/"
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/sites/books/NBK558998/"
   },
   {
     "id": 95,
@@ -1611,8 +1611,8 @@
     "difficulty": "Medium",
     "explanation": "Schizophrenia is a psychotic disorder characterized by combinations of positive symptoms, negative symptoms, cognitive changes, and functional impairment.",
     "tag": "Mental Disorders",
-    "sourceTitle": "NCBI Bookshelf — Bipolar Disorder",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK558998/"
+    "sourceTitle": "NCBI Bookshelf — Schizophrenia",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK539864/"
   },
   {
     "id": 96,
@@ -1628,8 +1628,8 @@
     "difficulty": "Easy",
     "explanation": "Generalized anxiety disorder involves excessive and difficult-to-control anxiety and worry across multiple domains, often accompanied by restlessness, fatigue, and muscle tension.",
     "tag": "Mental Disorders",
-    "sourceTitle": "NCBI Bookshelf — Bipolar Disorder",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK558998/"
+    "sourceTitle": "NCBI Bookshelf — Generalized Anxiety Disorder",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/sites/books/NBK441870/"
   },
   {
     "id": 97,
@@ -1645,8 +1645,8 @@
     "difficulty": "Medium",
     "explanation": "Obsessive-compulsive disorder involves obsessions, compulsions, or both. Compulsions are repetitive behaviors or mental acts performed in response to obsessions or rigid rules.",
     "tag": "Mental Disorders",
-    "sourceTitle": "NCBI Bookshelf — Bipolar Disorder",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK558998/"
+    "sourceTitle": "NCBI Bookshelf — Obsessive-Compulsive Disorder",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553162/"
   },
   {
     "id": 98,
@@ -1662,8 +1662,8 @@
     "difficulty": "Medium",
     "explanation": "Post-traumatic stress disorder can involve intrusion symptoms, avoidance, negative changes in cognition or mood, and alterations in arousal and reactivity after trauma exposure.",
     "tag": "Mental Disorders",
-    "sourceTitle": "NCBI Bookshelf — Bipolar Disorder",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK558998/"
+    "sourceTitle": "NCBI Bookshelf — Posttraumatic Stress Disorder",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK559129/"
   },
   {
     "id": 99,
@@ -1679,8 +1679,8 @@
     "difficulty": "Hard",
     "explanation": "Panic disorder involves recurrent unexpected panic attacks and persistent worry or maladaptive behavioral changes related to further attacks.",
     "tag": "Mental Disorders",
-    "sourceTitle": "NCBI Bookshelf — Bipolar Disorder",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK558998/"
+    "sourceTitle": "NCBI Bookshelf — Panic Disorder",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK430973/"
   },
   {
     "id": 100,
@@ -1697,6 +1697,6 @@
     "explanation": "A manic episode involves a distinct period of elevated, expansive, or irritable mood and increased energy or activity with associated symptoms and marked impairment or other specified consequences.",
     "tag": "Mental Disorders",
     "sourceTitle": "NCBI Bookshelf — Bipolar Disorder",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK558998/"
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/sites/books/NBK558998/"
   }
 ]
