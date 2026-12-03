@@ -3,10 +3,10 @@
     "id": 1,
     "question": "A biopsy shows cells that are larger than normal but retain their usual number and tissue arrangement. Which adaptation is present?",
     "options": [
-      "Hyperplasia",
-      "Metaplasia",
       "Hypertrophy",
-      "Dysplasia"
+      "Metaplasia",
+      "Dysplasia",
+      "Hyperplasia"
     ],
     "correctAnswer": "Hypertrophy",
     "category": "Pathophysiology",
@@ -20,10 +20,10 @@
     "id": 2,
     "question": "A chronically irritated epithelium replaces one mature cell type with another mature cell type better able to tolerate the stress. What is this reversible adaptation called?",
     "options": [
+      "Atrophy",
       "Metaplasia",
       "Anaplasia",
-      "Necrosis",
-      "Atrophy"
+      "Necrosis"
     ],
     "correctAnswer": "Metaplasia",
     "category": "Pathophysiology",
@@ -38,8 +38,8 @@
     "question": "A pathologist notes disorganized epithelial maturation, nuclear atypia, and variation in cell size. Which term best describes the finding?",
     "options": [
       "Hyperplasia",
-      "Dysplasia",
       "Hypertrophy",
+      "Dysplasia",
       "Atrophy"
     ],
     "correctAnswer": "Dysplasia",
@@ -54,10 +54,10 @@
     "id": 4,
     "question": "Which feature most clearly distinguishes apoptosis from necrosis?",
     "options": [
-      "Apoptosis is always caused by infection",
       "Apoptosis causes immediate tissue swelling",
-      "Apoptosis is a regulated cell-death process",
-      "Apoptosis always produces a large inflammatory response"
+      "Apoptosis always produces a large inflammatory response",
+      "Apoptosis is always caused by infection",
+      "Apoptosis is a regulated cell-death process"
     ],
     "correctAnswer": "Apoptosis is a regulated cell-death process",
     "category": "Pathophysiology",
@@ -71,10 +71,10 @@
     "id": 5,
     "question": "A region of tissue becomes pale and cool because arterial blood flow is inadequate. Which term describes the underlying perfusion problem?",
     "options": [
-      "Hyperemia",
       "Ischemia",
-      "Cyanosis",
-      "Congestion"
+      "Congestion",
+      "Hyperemia",
+      "Cyanosis"
     ],
     "correctAnswer": "Ischemia",
     "category": "Pathophysiology",
@@ -88,8 +88,8 @@
     "id": 6,
     "question": "A tissue has adequate blood flow but cannot use oxygen effectively at the cellular level. Which broad term describes inadequate oxygen availability or use?",
     "options": [
-      "Hypoxia",
       "Hyperplasia",
+      "Hypoxia",
       "Fibrosis",
       "Edema"
     ],
@@ -105,10 +105,10 @@
     "id": 7,
     "question": "A patient develops swelling because increased capillary permeability allows protein-rich fluid to move into the interstitial space. What is the resulting condition?",
     "options": [
-      "Atrophy",
-      "Edema",
       "Ischemia",
-      "Embolism"
+      "Embolism",
+      "Edema",
+      "Atrophy"
     ],
     "correctAnswer": "Edema",
     "category": "Pathophysiology",
@@ -122,10 +122,10 @@
     "id": 8,
     "question": "A chronic inflammatory lesion contains macrophages, lymphocytes, and fibroblasts, with ongoing tissue remodeling. Which process is most likely occurring?",
     "options": [
+      "Coagulation",
       "Acute inflammation",
-      "Chronic inflammation",
       "Physiologic hyperplasia",
-      "Coagulation"
+      "Chronic inflammation"
     ],
     "correctAnswer": "Chronic inflammation",
     "category": "Pathophysiology",
@@ -139,9 +139,9 @@
     "id": 9,
     "question": "A tumor has invaded adjacent tissue and established secondary growths in distant organs. Which feature makes it malignant?",
     "options": [
+      "It metastasizes",
       "It is encapsulated",
       "It grows slowly",
-      "It metastasizes",
       "It resembles the tissue of origin"
     ],
     "correctAnswer": "It metastasizes",
@@ -156,10 +156,10 @@
     "id": 10,
     "question": "A patient’s tumor is classified as carcinoma. From which broad tissue type did it arise?",
     "options": [
-      "Epithelial tissue",
-      "Skeletal muscle",
       "Peripheral nerve",
-      "Cartilage"
+      "Epithelial tissue",
+      "Cartilage",
+      "Skeletal muscle"
     ],
     "correctAnswer": "Epithelial tissue",
     "category": "Pathophysiology",
@@ -173,10 +173,10 @@
     "id": 11,
     "question": "A patient has a localized increase in cell number after hormonal stimulation, while the cells retain normal appearance. Which adaptation is most consistent with this description?",
     "options": [
+      "Apoptosis",
       "Necrosis",
       "Hyperplasia",
-      "Metaplasia",
-      "Apoptosis"
+      "Metaplasia"
     ],
     "correctAnswer": "Hyperplasia",
     "category": "Pathophysiology",
@@ -190,10 +190,10 @@
     "id": 12,
     "question": "A scarred organ contains excessive collagen deposited after repeated injury. Which pathologic process accounts for the increased connective tissue?",
     "options": [
-      "Fibrosis",
       "Dysplasia",
       "Autolysis",
-      "Metaplasia"
+      "Metaplasia",
+      "Fibrosis"
     ],
     "correctAnswer": "Fibrosis",
     "category": "Pathophysiology",
@@ -208,9 +208,9 @@
     "question": "A patient has an itchy, inflamed skin condition associated with impaired epidermal barrier function and increased transepidermal water loss. Which disorder best fits?",
     "options": [
       "Atopic dermatitis",
-      "Vitiligo",
       "Melanoma",
-      "Alopecia areata"
+      "Alopecia areata",
+      "Vitiligo"
     ],
     "correctAnswer": "Atopic dermatitis",
     "category": "Pathophysiology",
@@ -224,10 +224,10 @@
     "id": 14,
     "question": "A chronic skin disorder produces sharply demarcated erythematous plaques with adherent scale and accelerated epidermal turnover. Which diagnosis is most consistent?",
     "options": [
+      "Vitiligo",
       "Psoriasis",
       "Urticaria",
-      "Tinea pedis",
-      "Vitiligo"
+      "Tinea pedis"
     ],
     "correctAnswer": "Psoriasis",
     "category": "Pathophysiology",
@@ -242,8 +242,8 @@
     "question": "Which epidermal cell type produces the pigment that contributes to skin color and helps absorb ultraviolet radiation?",
     "options": [
       "Keratinocyte",
-      "Melanocyte",
       "Langerhans cell",
+      "Melanocyte",
       "Merkel cell"
     ],
     "correctAnswer": "Melanocyte",
@@ -258,10 +258,10 @@
     "id": 16,
     "question": "A patient has a lesion with asymmetry, irregular borders, variable pigmentation, and change over time. Which type of skin cancer is the key concern?",
     "options": [
-      "Basal cell carcinoma",
-      "Melanoma",
       "Actinic keratosis",
-      "Squamous papilloma"
+      "Squamous papilloma",
+      "Basal cell carcinoma",
+      "Melanoma"
     ],
     "correctAnswer": "Melanoma",
     "category": "Pathophysiology",
@@ -276,9 +276,9 @@
     "question": "A localized area of skin and underlying tissue is damaged by prolonged pressure, particularly over a bony prominence. What is the general condition called?",
     "options": [
       "Pressure injury",
+      "Urticaria",
       "Contact dermatitis",
-      "Seborrhea",
-      "Urticaria"
+      "Seborrhea"
     ],
     "correctAnswer": "Pressure injury",
     "category": "Pathophysiology",
@@ -292,8 +292,8 @@
     "id": 18,
     "question": "A patient develops small comedones and inflammatory papules after increased sebum production and follicular plugging. Which pilosebaceous disorder is present?",
     "options": [
-      "Acne vulgaris",
       "Rosacea",
+      "Acne vulgaris",
       "Psoriasis",
       "Cellulitis"
     ],
@@ -309,10 +309,10 @@
     "id": 19,
     "question": "A patient has sharply demarcated patches of depigmented skin due to loss of functioning melanocytes. Which condition is most likely?",
     "options": [
-      "Melasma",
-      "Vitiligo",
       "Lichen planus",
-      "Eczema"
+      "Eczema",
+      "Vitiligo",
+      "Melasma"
     ],
     "correctAnswer": "Vitiligo",
     "category": "Pathophysiology",
@@ -326,10 +326,10 @@
     "id": 20,
     "question": "A patient develops unilateral limb swelling after regional lymph nodes have been removed. Which mechanism best explains the swelling?",
     "options": [
+      "Excess synovial fluid",
       "Increased red-cell production",
-      "Impaired lymphatic drainage",
       "Increased epidermal turnover",
-      "Excess synovial fluid"
+      "Impaired lymphatic drainage"
     ],
     "correctAnswer": "Impaired lymphatic drainage",
     "category": "Pathophysiology",
@@ -343,8 +343,8 @@
     "id": 21,
     "question": "A patient with osteoarthritis has progressive loss of articular cartilage and formation of osteophytes. Which tissue change is central to the disease?",
     "options": [
-      "Autoimmune destruction of synovial membrane",
       "Degeneration of the whole joint, including cartilage and subchondral bone",
+      "Autoimmune destruction of synovial membrane",
       "Bacterial infection of the joint space",
       "Deposition of urate crystals"
     ],
@@ -360,10 +360,10 @@
     "id": 22,
     "question": "A patient has symmetric inflammatory joint disease, prolonged morning stiffness, and autoantibody-associated synovitis. Which disorder is most consistent?",
     "options": [
-      "Osteoarthritis",
-      "Rheumatoid arthritis",
       "Gout",
-      "Osteoporosis"
+      "Rheumatoid arthritis",
+      "Osteoporosis",
+      "Osteoarthritis"
     ],
     "correctAnswer": "Rheumatoid arthritis",
     "category": "Pathophysiology",
@@ -377,10 +377,10 @@
     "id": 23,
     "question": "A reduction in bone mass and deterioration of bone microarchitecture increase fracture susceptibility. Which condition is described?",
     "options": [
+      "Osteoarthritis",
       "Osteomyelitis",
       "Osteoporosis",
-      "Osteomalacia",
-      "Osteoarthritis"
+      "Osteomalacia"
     ],
     "correctAnswer": "Osteoporosis",
     "category": "Pathophysiology",
@@ -394,10 +394,10 @@
     "id": 24,
     "question": "A patient develops acute joint inflammation after monosodium urate crystals accumulate in synovial fluid. Which disorder is present?",
     "options": [
-      "Gout",
       "Rheumatoid arthritis",
       "Septic arthritis",
-      "Osteoarthritis"
+      "Osteoarthritis",
+      "Gout"
     ],
     "correctAnswer": "Gout",
     "category": "Pathophysiology",
@@ -411,10 +411,10 @@
     "id": 25,
     "question": "A bone infection causes inflammatory destruction of osseous tissue and may involve the marrow. What is the medical term?",
     "options": [
-      "Osteoporosis",
       "Osteomyelitis",
       "Osteoarthritis",
-      "Osteogenesis"
+      "Osteogenesis",
+      "Osteoporosis"
     ],
     "correctAnswer": "Osteomyelitis",
     "category": "Pathophysiology",
@@ -428,10 +428,10 @@
     "id": 26,
     "question": "A patient has muscle weakness that worsens with repeated activity and improves after rest. The underlying disorder involves antibodies targeting postsynaptic neuromuscular-junction proteins. Which diagnosis fits?",
     "options": [
-      "Multiple sclerosis",
+      "Amyotrophic lateral sclerosis",
       "Myasthenia gravis",
-      "Parkinson disease",
-      "Amyotrophic lateral sclerosis"
+      "Multiple sclerosis",
+      "Parkinson disease"
     ],
     "correctAnswer": "Myasthenia gravis",
     "category": "Pathophysiology",
@@ -445,9 +445,9 @@
     "id": 27,
     "question": "A genetic disorder causes progressive degeneration of skeletal muscle fibers and replacement by fat and connective tissue. Which broad disease class does this represent?",
     "options": [
-      "Muscular dystrophy",
       "Osteoarthritis",
       "Osteoporosis",
+      "Muscular dystrophy",
       "Tendinopathy"
     ],
     "correctAnswer": "Muscular dystrophy",
@@ -462,10 +462,10 @@
     "id": 28,
     "question": "A tendon becomes painful and disorganized after repetitive mechanical loading. Which structure is primarily affected?",
     "options": [
-      "Tendon",
-      "Synovial membrane",
       "Articular cartilage",
-      "Periosteum"
+      "Periosteum",
+      "Synovial membrane",
+      "Tendon"
     ],
     "correctAnswer": "Tendon",
     "category": "Pathophysiology",
@@ -480,9 +480,9 @@
     "question": "A child’s growth plate is disrupted, affecting longitudinal growth of a long bone. Which structure has been injured?",
     "options": [
       "Epiphyseal plate",
+      "Articular meniscus",
       "Periosteal surface",
-      "Medullary cavity",
-      "Articular meniscus"
+      "Medullary cavity"
     ],
     "correctAnswer": "Epiphyseal plate",
     "category": "Pathophysiology",
@@ -496,8 +496,8 @@
     "id": 30,
     "question": "A patient has loss of bone density due to inadequate mineralization of newly formed bone matrix. Which condition is most specifically associated with defective mineralization in adults?",
     "options": [
-      "Osteomalacia",
       "Osteoarthritis",
+      "Osteomalacia",
       "Osteomyelitis",
       "Gout"
     ],
@@ -513,10 +513,10 @@
     "id": 31,
     "question": "Atherosclerotic plaque narrows a coronary artery and limits myocardial perfusion during exertion. Which condition results from transient myocardial ischemia without myocardial cell death?",
     "options": [
-      "Stable angina",
-      "Myocardial infarction",
       "Endocarditis",
-      "Pericardial effusion"
+      "Pericardial effusion",
+      "Stable angina",
+      "Myocardial infarction"
     ],
     "correctAnswer": "Stable angina",
     "category": "Pathophysiology",
@@ -530,10 +530,10 @@
     "id": 32,
     "question": "A coronary thrombus completely blocks blood flow, and cardiac troponin levels rise after myocardial injury. What has occurred?",
     "options": [
+      "Pericarditis",
       "Stable angina",
-      "Myocardial infarction",
       "Aortic stenosis",
-      "Pericarditis"
+      "Myocardial infarction"
     ],
     "correctAnswer": "Myocardial infarction",
     "category": "Pathophysiology",
@@ -564,10 +564,10 @@
     "id": 34,
     "question": "A patient with extensive fluid loss develops hypotension and inadequate tissue perfusion. Which shock category is most likely?",
     "options": [
-      "Cardiogenic",
-      "Hypovolemic",
       "Neurogenic",
-      "Anaphylactic"
+      "Hypovolemic",
+      "Anaphylactic",
+      "Cardiogenic"
     ],
     "correctAnswer": "Hypovolemic",
     "category": "Pathophysiology",
@@ -581,10 +581,10 @@
     "id": 35,
     "question": "A severe systemic allergic response causes widespread vasodilation, increased vascular permeability, and reduced effective circulating volume. Which shock type is described?",
     "options": [
+      "Hypovolemic",
       "Cardiogenic",
-      "Obstructive",
       "Anaphylactic",
-      "Hypovolemic"
+      "Obstructive"
     ],
     "correctAnswer": "Anaphylactic",
     "category": "Pathophysiology",
@@ -598,10 +598,10 @@
     "id": 36,
     "question": "A patient has elevated systemic arterial pressure over time. Which vascular change contributes to chronic target-organ injury?",
     "options": [
-      "Increased pressure-related endothelial and arterial wall stress",
       "Permanent reduction in cardiac workload",
       "Loss of all sympathetic tone",
-      "Decreased vascular resistance in every tissue"
+      "Decreased vascular resistance in every tissue",
+      "Increased pressure-related endothelial and arterial wall stress"
     ],
     "correctAnswer": "Increased pressure-related endothelial and arterial wall stress",
     "category": "Pathophysiology",
@@ -615,10 +615,10 @@
     "id": 37,
     "question": "Which blood component is primarily responsible for transporting most oxygen from the lungs to peripheral tissues?",
     "options": [
-      "Platelets",
       "Erythrocytes",
       "Neutrophils",
-      "Albumin"
+      "Albumin",
+      "Platelets"
     ],
     "correctAnswer": "Erythrocytes",
     "category": "Pathophysiology",
@@ -632,10 +632,10 @@
     "id": 38,
     "question": "A patient has reduced hemoglobin concentration and decreased oxygen-carrying capacity. Which general condition is present?",
     "options": [
-      "Leukocytosis",
+      "Polycythemia",
       "Anemia",
-      "Thrombocytosis",
-      "Polycythemia"
+      "Leukocytosis",
+      "Thrombocytosis"
     ],
     "correctAnswer": "Anemia",
     "category": "Pathophysiology",
@@ -649,9 +649,9 @@
     "id": 39,
     "question": "A thrombus forms in a deep vein of the lower extremity. Which complication can occur if part of the thrombus travels to the pulmonary circulation?",
     "options": [
-      "Pulmonary embolism",
       "Aortic dissection",
       "Pericardial tamponade",
+      "Pulmonary embolism",
       "Lymphedema"
     ],
     "correctAnswer": "Pulmonary embolism",
@@ -666,10 +666,10 @@
     "id": 40,
     "question": "A patient has enlarged lymph nodes containing increased numbers of activated lymphocytes during an infection. What is this enlargement commonly called?",
     "options": [
-      "Lymphadenopathy",
-      "Thrombocytopenia",
       "Hemolysis",
-      "Aneurysm"
+      "Aneurysm",
+      "Thrombocytopenia",
+      "Lymphadenopathy"
     ],
     "correctAnswer": "Lymphadenopathy",
     "category": "Pathophysiology",
@@ -684,9 +684,9 @@
     "question": "A vessel wall weakens and develops a localized dilation. Which term describes this structural abnormality?",
     "options": [
       "Aneurysm",
+      "Thrombocytopenia",
       "Embolus",
-      "Stenosis",
-      "Thrombocytopenia"
+      "Stenosis"
     ],
     "correctAnswer": "Aneurysm",
     "category": "Pathophysiology",
@@ -700,8 +700,8 @@
     "id": 42,
     "question": "A patient develops widespread microvascular clotting with consumption of platelets and clotting factors, followed by bleeding. Which disorder is characterized by this paradoxical pattern?",
     "options": [
-      "Disseminated intravascular coagulation",
       "Iron-deficiency anemia",
+      "Disseminated intravascular coagulation",
       "Essential hypertension",
       "Hemophilia A"
     ],
@@ -717,10 +717,10 @@
     "id": 43,
     "question": "A patient has episodic airflow limitation caused by airway inflammation, bronchial hyperresponsiveness, and smooth-muscle constriction. Which disorder fits?",
     "options": [
-      "Asthma",
-      "Pulmonary fibrosis",
       "Pleural effusion",
-      "Pneumothorax"
+      "Pneumothorax",
+      "Asthma",
+      "Pulmonary fibrosis"
     ],
     "correctAnswer": "Asthma",
     "category": "Pathophysiology",
@@ -734,10 +734,10 @@
     "id": 44,
     "question": "A patient has destruction of alveolar walls and loss of elastic recoil, resulting in air trapping. Which condition is most characteristic?",
     "options": [
-      "Emphysema",
+      "Pulmonary edema",
       "Acute bronchitis",
       "Pleural effusion",
-      "Pulmonary edema"
+      "Emphysema"
     ],
     "correctAnswer": "Emphysema",
     "category": "Pathophysiology",
@@ -768,10 +768,10 @@
     "id": 46,
     "question": "A patient develops fever, cough, and an alveolar infiltrate caused by infection and inflammation of lung tissue. What is the general diagnosis?",
     "options": [
-      "Pneumonia",
-      "Pneumothorax",
       "Pulmonary hypertension",
-      "Atelectasis"
+      "Pneumonia",
+      "Atelectasis",
+      "Pneumothorax"
     ],
     "correctAnswer": "Pneumonia",
     "category": "Pathophysiology",
@@ -785,10 +785,10 @@
     "id": 47,
     "question": "A patient’s alveoli collapse, reducing the amount of ventilated lung tissue. What is this condition called?",
     "options": [
-      "Atelectasis",
+      "Pleuritis",
       "Bronchiectasis",
-      "Emphysema",
-      "Pleuritis"
+      "Atelectasis",
+      "Emphysema"
     ],
     "correctAnswer": "Atelectasis",
     "category": "Pathophysiology",
@@ -802,10 +802,10 @@
     "id": 48,
     "question": "A chronic interstitial lung disorder replaces normal elastic tissue with scar tissue and reduces lung compliance. Which process is occurring?",
     "options": [
-      "Pulmonary fibrosis",
       "Bronchospasm",
       "Pleural pneumothorax",
-      "Acute bronchitis"
+      "Acute bronchitis",
+      "Pulmonary fibrosis"
     ],
     "correctAnswer": "Pulmonary fibrosis",
     "category": "Pathophysiology",
@@ -819,10 +819,10 @@
     "id": 49,
     "question": "A blood gas shows elevated arterial carbon dioxide due to inadequate alveolar ventilation. Which term describes this abnormality?",
     "options": [
-      "Hypocapnia",
       "Hypercapnia",
       "Hypoglycemia",
-      "Hypernatremia"
+      "Hypernatremia",
+      "Hypocapnia"
     ],
     "correctAnswer": "Hypercapnia",
     "category": "Pathophysiology",
@@ -836,10 +836,10 @@
     "id": 50,
     "question": "An embolus obstructs pulmonary arterial blood flow. Which immediate physiologic consequence is most likely in the affected lung region?",
     "options": [
+      "Pulmonary compliance always increases",
       "Perfusion decreases relative to ventilation",
       "Ventilation stops while perfusion remains normal",
-      "Alveolar diffusion surface increases",
-      "Pulmonary compliance always increases"
+      "Alveolar diffusion surface increases"
     ],
     "correctAnswer": "Perfusion decreases relative to ventilation",
     "category": "Pathophysiology",
@@ -853,9 +853,9 @@
     "id": 51,
     "question": "A patient with chronic reflux develops intestinal-type columnar epithelium in the distal esophagus. Which cellular adaptation is present?",
     "options": [
-      "Metaplasia",
       "Hypertrophy",
       "Necrosis",
+      "Metaplasia",
       "Atrophy"
     ],
     "correctAnswer": "Metaplasia",
@@ -870,10 +870,10 @@
     "id": 52,
     "question": "A gastric biopsy identifies Helicobacter pylori-associated mucosal inflammation and ulceration. Which diagnosis is most consistent?",
     "options": [
-      "Peptic ulcer disease",
-      "Achalasia",
       "Diverticulosis",
-      "Hepatic steatosis"
+      "Hepatic steatosis",
+      "Achalasia",
+      "Peptic ulcer disease"
     ],
     "correctAnswer": "Peptic ulcer disease",
     "category": "Pathophysiology",
@@ -887,10 +887,10 @@
     "id": 53,
     "question": "A patient has patchy, transmural inflammation that can affect any segment of the gastrointestinal tract, with intervening normal areas. Which disease is most likely?",
     "options": [
-      "Ulcerative colitis",
       "Crohn disease",
-      "Celiac disease",
-      "Irritable bowel syndrome"
+      "Irritable bowel syndrome",
+      "Ulcerative colitis",
+      "Celiac disease"
     ],
     "correctAnswer": "Crohn disease",
     "category": "Pathophysiology",
@@ -921,10 +921,10 @@
     "id": 55,
     "question": "Gluten exposure triggers immune-mediated damage to small-intestinal villi, impairing absorption. Which disorder is described?",
     "options": [
-      "Celiac disease",
-      "Peptic ulcer disease",
       "Achalasia",
-      "Cholelithiasis"
+      "Cholelithiasis",
+      "Celiac disease",
+      "Peptic ulcer disease"
     ],
     "correctAnswer": "Celiac disease",
     "category": "Pathophysiology",
@@ -938,10 +938,10 @@
     "id": 56,
     "question": "Digestive enzymes become activated within pancreatic acinar cells instead of the intestinal lumen, causing autodigestion and inflammation. Which condition results?",
     "options": [
-      "Acute pancreatitis",
+      "Gastritis",
       "Cholecystitis",
       "Hepatitis",
-      "Gastritis"
+      "Acute pancreatitis"
     ],
     "correctAnswer": "Acute pancreatitis",
     "category": "Pathophysiology",
@@ -972,10 +972,10 @@
     "id": 58,
     "question": "A gallstone obstructs the cystic duct, leading to inflammation of the gallbladder. What is the diagnosis?",
     "options": [
-      "Cholecystitis",
-      "Pancreatitis",
       "Hepatitis",
-      "Appendicitis"
+      "Cholecystitis",
+      "Appendicitis",
+      "Pancreatitis"
     ],
     "correctAnswer": "Cholecystitis",
     "category": "Pathophysiology",
@@ -989,10 +989,10 @@
     "id": 59,
     "question": "A patient with chronic intestinal inflammation develops a narrowed segment due to scar tissue. Which complication is this?",
     "options": [
-      "Stricture",
+      "Hemorrhoid",
       "Varix",
-      "Fistula",
-      "Hemorrhoid"
+      "Stricture",
+      "Fistula"
     ],
     "correctAnswer": "Stricture",
     "category": "Pathophysiology",
@@ -1006,10 +1006,10 @@
     "id": 60,
     "question": "A patient has inflamed diverticula in the sigmoid colon, with localized pain and fever. Which diagnosis is most likely?",
     "options": [
-      "Diverticulitis",
       "Diverticulosis",
       "Celiac disease",
-      "Gastric ulcer"
+      "Gastric ulcer",
+      "Diverticulitis"
     ],
     "correctAnswer": "Diverticulitis",
     "category": "Pathophysiology",
@@ -1024,9 +1024,9 @@
     "question": "A patient develops jaundice and elevated liver enzymes after a viral infection damages hepatocytes. Which broad condition describes liver inflammation?",
     "options": [
       "Hepatitis",
-      "Cholelithiasis",
       "Pancreatitis",
-      "Peritonitis"
+      "Peritonitis",
+      "Cholelithiasis"
     ],
     "correctAnswer": "Hepatitis",
     "category": "Pathophysiology",
@@ -1040,10 +1040,10 @@
     "id": 62,
     "question": "A patient has premature activation of pancreatic enzymes with systemic inflammation and low circulating calcium due to fat saponification. Which diagnosis is most consistent?",
     "options": [
+      "Irritable bowel syndrome",
       "Acute pancreatitis",
       "Gastric outlet obstruction",
-      "Appendicitis",
-      "Irritable bowel syndrome"
+      "Appendicitis"
     ],
     "correctAnswer": "Acute pancreatitis",
     "category": "Pathophysiology",
@@ -1057,9 +1057,9 @@
     "id": 63,
     "question": "A patient has autoimmune destruction of pancreatic beta cells, leading to near-absolute insulin deficiency. Which type of diabetes is described?",
     "options": [
-      "Type 1 diabetes mellitus",
       "Type 2 diabetes mellitus",
       "Gestational diabetes",
+      "Type 1 diabetes mellitus",
       "Diabetes insipidus"
     ],
     "correctAnswer": "Type 1 diabetes mellitus",
@@ -1074,10 +1074,10 @@
     "id": 64,
     "question": "A patient has reduced tissue responsiveness to insulin and compensatory hyperinsulinemia early in the disease course. Which disorder is most consistent?",
     "options": [
-      "Type 2 diabetes mellitus",
-      "Type 1 diabetes mellitus",
       "Central diabetes insipidus",
-      "Hypoparathyroidism"
+      "Hypoparathyroidism",
+      "Type 1 diabetes mellitus",
+      "Type 2 diabetes mellitus"
     ],
     "correctAnswer": "Type 2 diabetes mellitus",
     "category": "Pathophysiology",
@@ -1092,9 +1092,9 @@
     "question": "A patient has elevated TSH and low free thyroxine due to primary thyroid-gland failure. Which endocrine state is present?",
     "options": [
       "Primary hypothyroidism",
+      "Pheochromocytoma",
       "Primary hyperthyroidism",
-      "Secondary hyperaldosteronism",
-      "Pheochromocytoma"
+      "Secondary hyperaldosteronism"
     ],
     "correctAnswer": "Primary hypothyroidism",
     "category": "Pathophysiology",
@@ -1108,8 +1108,8 @@
     "id": 66,
     "question": "A patient has suppressed TSH and elevated circulating thyroid hormone due to excessive thyroid-gland activity. Which condition is present?",
     "options": [
-      "Hyperthyroidism",
       "Hypothyroidism",
+      "Hyperthyroidism",
       "Adrenal insufficiency",
       "Hypoparathyroidism"
     ],
@@ -1125,10 +1125,10 @@
     "id": 67,
     "question": "A patient has cortisol deficiency due to adrenal cortex dysfunction, with reduced glucocorticoid production. Which disorder is described?",
     "options": [
-      "Addison disease",
-      "Cushing syndrome",
       "Acromegaly",
-      "Graves disease"
+      "Graves disease",
+      "Addison disease",
+      "Cushing syndrome"
     ],
     "correctAnswer": "Addison disease",
     "category": "Pathophysiology",
@@ -1142,10 +1142,10 @@
     "id": 68,
     "question": "A patient has prolonged excess cortisol exposure with central weight gain, muscle weakness, and altered glucose regulation. Which syndrome is most likely?",
     "options": [
-      "Cushing syndrome",
+      "Diabetes insipidus",
       "Addison disease",
       "Hashimoto thyroiditis",
-      "Diabetes insipidus"
+      "Cushing syndrome"
     ],
     "correctAnswer": "Cushing syndrome",
     "category": "Pathophysiology",
@@ -1176,10 +1176,10 @@
     "id": 70,
     "question": "A patient produces large volumes of dilute urine due to deficient antidiuretic hormone activity. Which disorder is most likely?",
     "options": [
-      "Diabetes insipidus",
-      "Diabetes mellitus",
       "Syndrome of inappropriate antidiuretic hormone secretion",
-      "Hyperaldosteronism"
+      "Diabetes insipidus",
+      "Hyperaldosteronism",
+      "Diabetes mellitus"
     ],
     "correctAnswer": "Diabetes insipidus",
     "category": "Pathophysiology",
@@ -1193,10 +1193,10 @@
     "id": 71,
     "question": "An ischemic event damages a cerebral artery territory after a thrombus obstructs blood flow. Which stroke type is described?",
     "options": [
-      "Ischemic stroke",
+      "Transient global amnesia",
       "Hemorrhagic stroke",
-      "Subdural hematoma",
-      "Transient global amnesia"
+      "Ischemic stroke",
+      "Subdural hematoma"
     ],
     "correctAnswer": "Ischemic stroke",
     "category": "Pathophysiology",
@@ -1211,9 +1211,9 @@
     "question": "A cerebral vessel ruptures and blood accumulates within the brain parenchyma. Which stroke mechanism is present?",
     "options": [
       "Thrombotic ischemia",
-      "Intracerebral hemorrhage",
       "Transient ischemic attack",
-      "Cerebral vasospasm without bleeding"
+      "Cerebral vasospasm without bleeding",
+      "Intracerebral hemorrhage"
     ],
     "correctAnswer": "Intracerebral hemorrhage",
     "category": "Pathophysiology",
@@ -1228,9 +1228,9 @@
     "question": "A patient has bradykinesia, rigidity, and resting tremor associated with degeneration of dopamine-producing neurons in the substantia nigra. Which disease fits?",
     "options": [
       "Parkinson disease",
-      "Alzheimer disease",
       "Multiple sclerosis",
-      "Myasthenia gravis"
+      "Myasthenia gravis",
+      "Alzheimer disease"
     ],
     "correctAnswer": "Parkinson disease",
     "category": "Pathophysiology",
@@ -1244,10 +1244,10 @@
     "id": 74,
     "question": "A patient has immune-mediated destruction of central nervous system myelin, causing lesions separated in time and location. Which disorder is most likely?",
     "options": [
+      "Huntington disease",
       "Multiple sclerosis",
       "Parkinson disease",
-      "Peripheral neuropathy",
-      "Huntington disease"
+      "Peripheral neuropathy"
     ],
     "correctAnswer": "Multiple sclerosis",
     "category": "Pathophysiology",
@@ -1261,9 +1261,9 @@
     "id": 75,
     "question": "A patient experiences recurrent, unprovoked episodes caused by excessive synchronous neuronal activity. Which neurologic disorder is described?",
     "options": [
-      "Epilepsy",
       "Meningitis",
       "Narcolepsy",
+      "Epilepsy",
       "Hydrocephalus"
     ],
     "correctAnswer": "Epilepsy",
@@ -1278,10 +1278,10 @@
     "id": 76,
     "question": "Inflammation of the meninges surrounding the brain and spinal cord is called what?",
     "options": [
-      "Encephalopathy",
-      "Meningitis",
       "Myelopathy",
-      "Neuropathy"
+      "Neuropathy",
+      "Encephalopathy",
+      "Meningitis"
     ],
     "correctAnswer": "Meningitis",
     "category": "Pathophysiology",
@@ -1296,9 +1296,9 @@
     "question": "A patient has progressive cognitive decline with extracellular amyloid plaques and intracellular tau neurofibrillary tangles. Which disease is most associated with this pathology?",
     "options": [
       "Alzheimer disease",
+      "Migraine",
       "Parkinson disease",
-      "Multiple sclerosis",
-      "Migraine"
+      "Multiple sclerosis"
     ],
     "correctAnswer": "Alzheimer disease",
     "category": "Pathophysiology",
@@ -1312,8 +1312,8 @@
     "id": 78,
     "question": "A patient has increased intraocular pressure that damages the optic nerve and causes progressive visual-field loss. Which condition is described?",
     "options": [
-      "Glaucoma",
       "Cataract",
+      "Glaucoma",
       "Macular degeneration",
       "Retinal detachment"
     ],
@@ -1329,10 +1329,10 @@
     "id": 79,
     "question": "The normally transparent lens becomes cloudy, causing blurred vision and glare. Which condition is present?",
     "options": [
-      "Cataract",
-      "Glaucoma",
       "Conjunctivitis",
-      "Presbyopia"
+      "Presbyopia",
+      "Cataract",
+      "Glaucoma"
     ],
     "correctAnswer": "Cataract",
     "category": "Pathophysiology",
@@ -1346,10 +1346,10 @@
     "id": 80,
     "question": "A patient has sensory loss in a stocking-and-glove distribution due to length-dependent peripheral nerve injury. Which term best describes the disorder?",
     "options": [
-      "Peripheral polyneuropathy",
+      "Myopathy",
       "Meningitis",
       "Aphasia",
-      "Myopathy"
+      "Peripheral polyneuropathy"
     ],
     "correctAnswer": "Peripheral polyneuropathy",
     "category": "Pathophysiology",
@@ -1380,10 +1380,10 @@
     "id": 82,
     "question": "A patient has irregular ovulation, hyperandrogenic features, and polycystic ovarian morphology. Which syndrome is most consistent?",
     "options": [
-      "Polycystic ovary syndrome",
-      "Premature ovarian insufficiency",
       "Endometriosis",
-      "Pelvic inflammatory disease"
+      "Polycystic ovary syndrome",
+      "Pelvic inflammatory disease",
+      "Premature ovarian insufficiency"
     ],
     "correctAnswer": "Polycystic ovary syndrome",
     "category": "Pathophysiology",
@@ -1397,10 +1397,10 @@
     "id": 83,
     "question": "A fertilized ovum implants outside the uterine cavity, most commonly in a fallopian tube. What is this pregnancy complication called?",
     "options": [
-      "Ectopic pregnancy",
+      "Gestational trophoblastic neoplasia",
       "Molar pregnancy",
-      "Placenta previa",
-      "Gestational trophoblastic neoplasia"
+      "Ectopic pregnancy",
+      "Placenta previa"
     ],
     "correctAnswer": "Ectopic pregnancy",
     "category": "Pathophysiology",
@@ -1414,10 +1414,10 @@
     "id": 84,
     "question": "A benign enlargement of periurethral prostate tissue compresses the prostatic urethra and contributes to urinary symptoms. Which condition fits?",
     "options": [
-      "Benign prostatic hyperplasia",
       "Prostatitis",
       "Testicular torsion",
-      "Epididymitis"
+      "Epididymitis",
+      "Benign prostatic hyperplasia"
     ],
     "correctAnswer": "Benign prostatic hyperplasia",
     "category": "Pathophysiology",
@@ -1432,9 +1432,9 @@
     "question": "A patient has inflammation of the endometrium and fallopian tubes associated with ascending infection of the upper reproductive tract. Which broad condition is described?",
     "options": [
       "Pelvic inflammatory disease",
-      "Endometriosis",
       "Ovarian torsion",
-      "Cervical ectropion"
+      "Cervical ectropion",
+      "Endometriosis"
     ],
     "correctAnswer": "Pelvic inflammatory disease",
     "category": "Pathophysiology",
@@ -1448,10 +1448,10 @@
     "id": 86,
     "question": "A disorder features ectopic endometrial tissue and inflammatory lesions that may develop adhesions and fibrotic changes. Which feature is central to its pathophysiology?",
     "options": [
+      "Degeneration of substantia nigra neurons",
       "Chronic local inflammation and immune dysregulation",
       "Autoimmune destruction of pancreatic beta cells",
-      "Loss of renal podocytes",
-      "Degeneration of substantia nigra neurons"
+      "Loss of renal podocytes"
     ],
     "correctAnswer": "Chronic local inflammation and immune dysregulation",
     "category": "Pathophysiology",
@@ -1465,9 +1465,9 @@
     "id": 87,
     "question": "A patient has a sustained reduction in glomerular filtration and progressive kidney structural damage for more than three months. Which diagnosis is appropriate?",
     "options": [
-      "Chronic kidney disease",
       "Acute kidney injury",
       "Nephrolithiasis",
+      "Chronic kidney disease",
       "Cystitis"
     ],
     "correctAnswer": "Chronic kidney disease",
@@ -1482,10 +1482,10 @@
     "id": 88,
     "question": "A sudden decrease in renal function leads to accumulation of nitrogenous waste and disturbances in fluid and electrolyte balance. Which condition is described?",
     "options": [
-      "Acute kidney injury",
-      "Chronic kidney disease",
       "Nephrotic syndrome",
-      "Renal cell carcinoma"
+      "Renal cell carcinoma",
+      "Chronic kidney disease",
+      "Acute kidney injury"
     ],
     "correctAnswer": "Acute kidney injury",
     "category": "Pathophysiology",
@@ -1500,9 +1500,9 @@
     "question": "A patient has heavy proteinuria, hypoalbuminemia, edema, and hyperlipidemia due to glomerular filtration-barrier injury. Which syndrome is present?",
     "options": [
       "Nephrotic syndrome",
+      "Renal tubular acidosis",
       "Nephritic syndrome",
-      "Cystitis",
-      "Renal tubular acidosis"
+      "Cystitis"
     ],
     "correctAnswer": "Nephrotic syndrome",
     "category": "Pathophysiology",
@@ -1516,8 +1516,8 @@
     "id": 90,
     "question": "A bacterial infection is limited to the urinary bladder and causes dysuria and urinary frequency. What is the condition called?",
     "options": [
-      "Cystitis",
       "Pyelonephritis",
+      "Cystitis",
       "Glomerulonephritis",
       "Ureterolithiasis"
     ],
@@ -1533,10 +1533,10 @@
     "id": 91,
     "question": "An ascending urinary infection reaches the renal pelvis and kidney parenchyma. Which diagnosis is most consistent?",
     "options": [
-      "Pyelonephritis",
-      "Urethritis",
       "Cystitis",
-      "Nephrolithiasis"
+      "Nephrolithiasis",
+      "Pyelonephritis",
+      "Urethritis"
     ],
     "correctAnswer": "Pyelonephritis",
     "category": "Pathophysiology",
@@ -1550,10 +1550,10 @@
     "id": 92,
     "question": "Immune-complex deposition and complement activation injure glomeruli, producing hematuria and reduced filtration. Which disorder class is described?",
     "options": [
-      "Glomerulonephritis",
+      "Polycystic kidney disease",
       "Cystitis",
       "Nephrolithiasis",
-      "Polycystic kidney disease"
+      "Glomerulonephritis"
     ],
     "correctAnswer": "Glomerulonephritis",
     "category": "Pathophysiology",
@@ -1584,10 +1584,10 @@
     "id": 94,
     "question": "A patient has episodes of mania and episodes of depression over time. Which disorder class is most consistent?",
     "options": [
-      "Bipolar disorder",
-      "Generalized anxiety disorder",
       "Schizophrenia",
-      "Specific phobia"
+      "Bipolar disorder",
+      "Specific phobia",
+      "Generalized anxiety disorder"
     ],
     "correctAnswer": "Bipolar disorder",
     "category": "Pathophysiology",
@@ -1601,10 +1601,10 @@
     "id": 95,
     "question": "A patient has persistent delusions, hallucinations, disorganized thinking, and functional impairment. Which disorder is most consistent?",
     "options": [
-      "Schizophrenia",
+      "Persistent depressive disorder",
       "Panic disorder",
-      "OCD",
-      "Persistent depressive disorder"
+      "Schizophrenia",
+      "OCD"
     ],
     "correctAnswer": "Schizophrenia",
     "category": "Pathophysiology",
@@ -1618,10 +1618,10 @@
     "id": 96,
     "question": "A patient experiences excessive, difficult-to-control worry across multiple life domains, accompanied by tension and restlessness. Which condition is most likely?",
     "options": [
-      "Generalized anxiety disorder",
       "Specific phobia",
       "Bipolar I disorder",
-      "Delirium"
+      "Delirium",
+      "Generalized anxiety disorder"
     ],
     "correctAnswer": "Generalized anxiety disorder",
     "category": "Pathophysiology",
@@ -1636,9 +1636,9 @@
     "question": "A patient has recurrent intrusive thoughts and repetitive behaviors performed in response to distressing obsessions. Which disorder is described?",
     "options": [
       "Obsessive-compulsive disorder",
-      "Schizophrenia",
       "Bipolar disorder",
-      "Adjustment disorder"
+      "Adjustment disorder",
+      "Schizophrenia"
     ],
     "correctAnswer": "Obsessive-compulsive disorder",
     "category": "Pathophysiology",
@@ -1652,10 +1652,10 @@
     "id": 98,
     "question": "A patient develops persistent symptoms after exposure to a traumatic event, including intrusive recollections, avoidance, and heightened arousal. Which disorder is most consistent?",
     "options": [
+      "Somatic symptom disorder",
       "Post-traumatic stress disorder",
       "Generalized anxiety disorder",
-      "Panic disorder",
-      "Somatic symptom disorder"
+      "Panic disorder"
     ],
     "correctAnswer": "Post-traumatic stress disorder",
     "category": "Pathophysiology",
@@ -1669,9 +1669,9 @@
     "id": 99,
     "question": "A patient has recurrent unexpected panic attacks followed by persistent concern about additional attacks and related behavioral changes. Which diagnosis fits?",
     "options": [
-      "Panic disorder",
       "Social anxiety disorder",
       "Major depressive disorder",
+      "Panic disorder",
       "Schizotypal personality disorder"
     ],
     "correctAnswer": "Panic disorder",
@@ -1686,10 +1686,10 @@
     "id": 100,
     "question": "A patient has periods of markedly elevated or irritable mood, increased energy, and changes in sleep and goal-directed activity that are clearly different from baseline. Which episode type is most relevant to bipolar I disorder?",
     "options": [
-      "Manic episode",
-      "Brief psychotic episode",
       "Dissociative episode",
-      "Panic attack"
+      "Panic attack",
+      "Brief psychotic episode",
+      "Manic episode"
     ],
     "correctAnswer": "Manic episode",
     "category": "Pathophysiology",
